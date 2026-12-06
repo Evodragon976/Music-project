@@ -1,19 +1,20 @@
 /* static/style.css */
 /* ---------------------------------------------------------
    Escape Room "Nacht im Impressionismus"
-   Warme, papierne Farbtöne. Grosse Touch-Ziele (min. 48px),
-   keine Hover-Abhängigkeit. Serifen für den poetischen Ton.
+   Nacht-Schwarz mit weissem Text und goldenen Akzenten --
+   bewusst warm gehalten, damit es nach Sternennacht wirkt
+   und nicht nach Standard-Website. Grosse Touch-Ziele.
    --------------------------------------------------------- */
 
 :root {
-  --tinte: #2c2a3a;         /* Nachtblau, fast schwarz, aber warm */
-  --papier: #f6efe3;         /* alter Papiergrund */
-  --papier-tief: #efe4d0;   /* zweite Papierebene */
-  --gold: #c99b4e;           /* Sternennacht-Gold */
-  --gold-weich: #e8cf9e;
-  --violett: #6b5b8f;        /* Dämmerung */
-  --gruen: #7a8b6f;          /* gedämpftes Garten-Grün */
-  --rot-warm: #a4533c;       /* für Fehler, aber nicht laut */
+  --grund: #0b0b0f;          /* tiefschwarz, fast warm */
+  --karte: #16161d;          /* leichte Erhebung für Karten */
+  --text: #f4f0e6;           /* weiches Weiss, kein hartes #fff */
+  --text-schwach: #a9a297;   /* Nebentöne, Zitate */
+  --gold: #d4a84c;           /* Sternennacht-Gold */
+  --violett: #9a86bd;        /* Dämmerung, für Überschriften */
+  --gruen: #8fae82;          /* Erfolg */
+  --rot: #cf7a63;            /* Fehler */
 }
 
 * { box-sizing: border-box; }
@@ -23,11 +24,10 @@ html { font-size: 17px; }
 body {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
-  color: var(--tinte);
+  color: var(--text);
   line-height: 1.6;
   -webkit-text-size-adjust: 100%;
-  /* dezenter Verlauf wie ein Abendhimmel */
-  background: linear-gradient(180deg, #f6efe3 0%, #f2e6cf 55%, #ecd9c4 100%);
+  background: var(--grund);
   min-height: 100vh;
 }
 
@@ -41,9 +41,9 @@ body {
   align-items: center;
   gap: 1rem;
   padding: 0.7rem 1.2rem;
-  background: var(--tinte);
-  color: var(--gold-weich);
-  border-bottom: 3px solid var(--gold);
+  background: #000;
+  color: var(--gold);
+  border-bottom: 1px solid rgba(212, 168, 76, 0.4);
 }
 
 #timer {
@@ -53,7 +53,7 @@ body {
   font-weight: bold;
 }
 
-#timer.warnend { color: #e8a48f; animation: pulsieren 1s infinite; }
+#timer.warnend { color: var(--rot); animation: pulsieren 1s infinite; }
 
 @keyframes pulsieren {
   0%, 100% { opacity: 1; }
@@ -77,25 +77,31 @@ main {
   to   { opacity: 1; transform: none; }
 }
 
-h1 { font-size: 2.1rem; margin: 0.6em 0 0.1em; color: var(--tinte); }
+h1 {
+  font-size: 2.1rem;
+  margin: 0.6em 0 0.1em;
+  color: var(--text);
+  letter-spacing: 0.02em;
+}
 
-.untertitel { font-style: italic; color: var(--violett); margin-top: 0; }
+.untertitel { font-style: italic; color: var(--text-schwach); margin-top: 0; }
 
 h2 {
   color: var(--violett);
-  border-bottom: 2px solid var(--gold-weich);
+  border-bottom: 1px solid rgba(212, 168, 76, 0.35);
   padding-bottom: 0.25em;
   margin-top: 1.2em;
 }
 
+h3 { color: var(--gold); margin-bottom: 0.3em; }
+
 /* ---------- Karten & Blöcke ---------- */
 .karte {
-  background: rgba(255, 253, 247, 0.75);
-  border: 1px solid var(--gold-weich);
+  background: var(--karte);
+  border: 1px solid rgba(212, 168, 76, 0.25);
   border-radius: 14px;
   padding: 1.2rem 1.3rem;
   margin: 1rem 0;
-  box-shadow: 0 2px 10px rgba(44, 42, 58, 0.08);
 }
 
 .regeln li, .zusammenfassung li { margin-bottom: 0.55em; }
@@ -104,25 +110,26 @@ h2 {
   margin: 1.2rem auto;
   max-width: 34em;
   padding: 1rem 1.4rem;
-  border-left: 4px solid var(--gold);
-  background: rgba(255, 253, 247, 0.6);
+  border-left: 3px solid var(--gold);
+  background: var(--karte);
   font-style: italic;
   font-size: 1.15rem;
+  color: var(--text);
 }
 
-.gedicht footer { font-style: normal; font-size: 0.9rem; color: var(--violett); }
+.gedicht footer { font-style: normal; font-size: 0.9rem; color: var(--text-schwach); }
 
-.quelle { font-size: 0.85rem; color: var(--violett); text-align: right; }
+.quelle { font-size: 0.85rem; color: var(--text-schwach); text-align: right; }
 
 .aufgabe { font-size: 1.05rem; }
 
-/* ---------- Bild ---------- */
+/* ---------- Bild: dünner goldener Rahmen, wie in einem Nachtmuseum ---------- */
 .bild-rahmen {
   margin: 1rem 0 0.3rem;
-  border: 10px solid #fffdf7;
-  border-radius: 6px;
-  box-shadow: 0 4px 18px rgba(44, 42, 58, 0.25);
-  background: var(--tinte);
+  border: 1px solid rgba(212, 168, 76, 0.55);
+  border-radius: 4px;
+  background: #000;
+  overflow: hidden;
 }
 
 .bild-rahmen img {
@@ -138,7 +145,7 @@ h2 {
   align-items: center;
   justify-content: center;
   text-align: center;
-  color: var(--gold-weich);
+  color: var(--text-schwach);
   padding: 2rem;
 }
 
@@ -146,18 +153,18 @@ h2 {
 .btn {
   font-family: inherit;
   font-size: 1rem;
-  color: var(--papier);
-  background: var(--violett);
+  color: #14100a;
+  background: var(--gold);
   border: none;
   border-radius: 12px;
-  padding: 0.85rem 1.4rem;   /* grosse Zielfläche fürs Tablet */
+  padding: 0.85rem 1.4rem;   /* grosse Zielflaeche fürs Tablet */
   min-height: 48px;
   cursor: pointer;
   touch-action: manipulation;
-  transition: background 0.2s, transform 0.1s;
+  transition: transform 0.1s, filter 0.2s;
 }
 
-.btn:active { transform: scale(0.97); background: var(--gold); }
+.btn:active { transform: scale(0.97); filter: brightness(1.15); }
 
 .btn.gross {
   display: block;
@@ -165,7 +172,6 @@ h2 {
   max-width: 340px;
   margin: 1.4rem auto 0.4rem;
   font-size: 1.15rem;
-  background: var(--rot-warm);
 }
 
 .antwort {
@@ -173,9 +179,9 @@ h2 {
   width: 100%;
   text-align: left;
   margin: 0.55rem 0;
-  background: #fffdf7;
-  color: var(--tinte);
-  border: 2px solid var(--gold-weich);
+  background: var(--karte);
+  color: var(--text);
+  border: 1px solid rgba(244, 240, 230, 0.25);
   border-radius: 12px;
   padding: 0.9rem 1.1rem;
   min-height: 52px;
@@ -186,9 +192,11 @@ h2 {
   transition: border-color 0.2s, background 0.2s;
 }
 
-.antwort.gewaehlt { border-color: var(--violett); background: #f1ecf7; }
-.antwort.richtig   { border-color: var(--gruen); background: #e9efe3; }
-.antwort.falsch    { border-color: var(--rot-warm); background: #f5e3dd; animation: wackeln 0.3s; }
+.antwort:active { border-color: var(--gold); }
+.antwort.gewaehlt { border-color: var(--gold); background: #1d1a22; }
+.antwort.richtig   { border-color: var(--gruen); background: #17211a; }
+.antwort.falsch    { border-color: var(--rot); background: #231612; animation: wackeln 0.3s; }
+.antwort:disabled   { opacity: 0.6; }
 
 @keyframes wackeln {
   0%, 100% { transform: none; }
@@ -197,7 +205,7 @@ h2 {
 }
 
 .frage-block { margin: 1.4rem 0; }
-.frage-block p.frage { font-weight: bold; margin-bottom: 0.4rem; }
+.frage-block p.frage { font-weight: bold; margin-bottom: 0.4rem; color: var(--text); }
 
 .rueckmeldung {
   min-height: 1.4em;
@@ -206,7 +214,11 @@ h2 {
   margin-top: 0.3rem;
 }
 
-/* ---------- Ende-Schleier ---------- */
+/* ---------- Ende-Schleier ----------
+   FIX: frueher stand hier display:flex auf der ID, und die Regel
+   .versteckt{display:none} war schwächer -- der Schleier war deshalb
+   sofort sichtbar und liess sich nicht weiklicken. Jetzt gilt
+   .versteckt mit !important fuer ALLE Elemente. */
 #endeschleier {
   position: fixed;
   inset: 0;
@@ -214,22 +226,23 @@ h2 {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(44, 42, 58, 0.88);
+  background: rgba(0, 0, 0, 0.92);
 }
 
 .ende-box {
-  background: var(--papier);
-  border: 3px solid var(--gold);
+  background: var(--karte);
+  border: 1px solid var(--gold);
   border-radius: 16px;
   max-width: 420px;
   margin: 1rem;
   padding: 1.6rem;
   text-align: center;
+  color: var(--text);
 }
 
-.versteckt { display: none; }
+.versteckt { display: none !important; }
 
-/* kleine Tablets hochformatig: alles darf atmen */
+/* grosse Tablets: alles darf atmen */
 @media (min-width: 600px) {
   html { font-size: 18px; }
   main { padding: 2rem 1.5rem 5rem; }
