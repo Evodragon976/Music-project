@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Nacht im Impressionismus &ndash; ein Escape Room</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <!-- Kopfzeile mit Timer, sichtbar ab Spielstart -->
+  <header id="kopfzeile" class="versteckt">
+    <div id="timer" aria-live="polite">15:00</div>
+    <div id="station-anzeige">Station 0 / 5</div>
+  </header>
+
+  <main id="buehne">
+
+    <!-- ============ Start & Regeln ============ -->
+    <section id="start" class="station aktiv">
+      <h1>Flucht in die Nacht</h1>
+      <p class="untertitel">Ein Escape Room aus Musik, Dichtung und Malerei &mdash; Impressionismus &amp; seine Freunde</p>
+      <div class="karte">
+        <h2>Willkommen</h2>
+        <p>
+          Die Uhr ist auf 15 Minuten gestellt. In dieser Zeit durchquerst du
+          fünf Stationen: eine Frage zum Bild, eine Gedichtaufgabe,
+          eine Musikanalyse, eine Verknüpfung &mdash; und ein Finale.
+        </p>
+        <ul class="regeln">
+          <li>Tippe auf die Antworten &mdash; das Spiel ist für Tablets gemacht.</li>
+          <li>Jede Station ist bestanden, wenn alle Fragen korrekt gelöst sind.</li>
+          <li>Der Countdown läuft unerbittlich. Um 00:00 ist die Nacht vorbei.</li>
+        </ul>
+        <button class="btn gross" id="btn-start">In die Nacht eintreten</button>
+      </div>
+    </section>
+
+    <!-- ============ Station 1: Bildbeschreibung ============ -->
+    <section id="station1" class="station">
+      <h2>Station 1 &middot; Das Bild</h2>
+      <figure class="bild-rahmen">
+        <img id="vangogh-bild"
+             src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+             alt="Vincent van Gogh: Die Sternennacht, 1889, Öl auf Leinwand"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="bild-ersatz" style="display:none;">
+          Das Bild konnte nicht geladen werden.<br>
+          Lege eine Datei <em>sternennacht.jpg</em> unter <em>static/img/</em> ab.
+        </div>
+      </figure>
+      <p class="quelle">Vincent van Gogh, &bdquo;Die Sternennacht&ldquo; (1889), Museum of Modern Art, New York</p>
+      <div id="fragen1"></div>
+    </section>
+
+    <!-- ============ Station 2: Gedicht-Vergleich ============ -->
+    <section id="station2" class="station">
+      <h2>Station 2 &middot; Das Gedicht</h2>
+      <blockquote class="gedicht">
+        <p>&bdquo;Die Sommernacht, und andachtvoll der dunkle Garten&ldquo;</p>
+        <footer>&mdash; Max Dauthendey, &bdquo;Die Sommernacht&ldquo;</footer>
+      </blockquote>
+      <p class="aufgabe">Ordne jede Textzeile dem passenden Bildmerkmal zu. Tippe zuerst die Zeile an, dann das Merkmal.</p>
+      <div id="zuordnung2"></div>
+    </section>
+
+    <!-- ============ Station 3: Lied-Analyse ============ -->
+    <section id="station3" class="station">
+      <h2>Station 3 &middot; Das Lied</h2>
+      <div class="karte">
+        <p>
+          <strong>Claude Debussy: &bdquo;Clair de Lune&ldquo;</strong> &mdash;
+          der dritte Satz der <em>Suite bergamasque</em> (1905).
+          Der Titel nimmt ein Gedicht von Paul Verlaine auf:
+          Mondlicht, das auf dem stillen Wasser zittert.
+        </p>
+      </div>
+      <div id="fragen3"></div>
+    </section>
+
+    <!-- ============ Station 4: Vergleich ============ -->
+    <section id="station4" class="station">
+      <h2>Station 4 &middot; Musik, Wort, Farbe</h2>
+      <p class="aufgabe">Was halten Debussys Musik, Dauthendeys Gedicht und Van Goghs Bild gemeinsam? Wähle alle passenden Begriffe.</p>
+      <div id="vergleich4"></div>
+    </section>
+
+    <!-- ============ Station 5: Finale ============ -->
+    <section id="station5" class="station">
+      <h2>Finale &middot; Die Nacht läutet</h2>
+      <div class="karte finale">
+        <p id="zeit-ergebnis"></p>
+        <h3>Der Impressionismus in drei Zügen</h3>
+        <ul class="zusammenfassung">
+          <li><strong>Zeit:</strong> Industrialisierung und Urbanisierung beschleunigten das Leben &mdash; Künstler suchten Ruhe und Natur als Rückzugsort.</li>
+          <li><strong>Klang:</strong> Debussys &bdquo;Clair de Lune&ldquo; löst starre Formen auf: weiche, flüchtige Momentaufnahmen statt strenger Struktur.</li>
+          <li><strong>Bild:</strong> Van Goghs wirbelnde Pinselstriche fangen Bewegung und Stimmung ein &mdash; das Gefühl zählt mehr als die genaue Abbildung.</li>
+        </ul>
+        <button class="btn gross" id="btn-neustart">Noch einmal spielen</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Ende-Screen, wenn die Zeit abgelaufen ist -->
+  <div id="endeschleier" class="versteckt">
+    <div class="ende-box">
+      <h2>Die Zeit ist um.</h2>
+      <p id="ende-text"></p>
+      <button class="btn gross" id="btn-endeneustart">Von vorn beginnen</button>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

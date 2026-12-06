@@ -1,0 +1,240 @@
+/* static/style.css */
+/* ---------------------------------------------------------
+   Escape Room "Nacht im Impressionismus"
+   Warme, papierne Farbtöne. Grosse Touch-Ziele (min. 48px),
+   keine Hover-Abhängigkeit. Serifen für den poetischen Ton.
+   --------------------------------------------------------- */
+
+:root {
+  --tinte: #2c2a3a;         /* Nachtblau, fast schwarz, aber warm */
+  --papier: #f6efe3;         /* alter Papiergrund */
+  --papier-tief: #efe4d0;   /* zweite Papierebene */
+  --gold: #c99b4e;           /* Sternennacht-Gold */
+  --gold-weich: #e8cf9e;
+  --violett: #6b5b8f;        /* Dämmerung */
+  --gruen: #7a8b6f;          /* gedämpftes Garten-Grün */
+  --rot-warm: #a4533c;       /* für Fehler, aber nicht laut */
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 17px; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--tinte);
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+  /* dezenter Verlauf wie ein Abendhimmel */
+  background: linear-gradient(180deg, #f6efe3 0%, #f2e6cf 55%, #ecd9c4 100%);
+  min-height: 100vh;
+}
+
+/* ---------- Kopfzeile mit Timer ---------- */
+#kopfzeile {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.7rem 1.2rem;
+  background: var(--tinte);
+  color: var(--gold-weich);
+  border-bottom: 3px solid var(--gold);
+}
+
+#timer {
+  font-variant-numeric: tabular-nums;
+  font-size: 1.6rem;
+  letter-spacing: 0.08em;
+  font-weight: bold;
+}
+
+#timer.warnend { color: #e8a48f; animation: pulsieren 1s infinite; }
+
+@keyframes pulsieren {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+#station-anzeige { font-size: 1rem; letter-spacing: 0.05em; }
+
+/* ---------- Bühnen-Layout ---------- */
+main {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 1.5rem 1.1rem 4rem;
+}
+
+.station { display: none; }
+.station.aktiv { display: block; animation: aufsteigen 0.5s ease; }
+
+@keyframes aufsteigen {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: none; }
+}
+
+h1 { font-size: 2.1rem; margin: 0.6em 0 0.1em; color: var(--tinte); }
+
+.untertitel { font-style: italic; color: var(--violett); margin-top: 0; }
+
+h2 {
+  color: var(--violett);
+  border-bottom: 2px solid var(--gold-weich);
+  padding-bottom: 0.25em;
+  margin-top: 1.2em;
+}
+
+/* ---------- Karten & Blöcke ---------- */
+.karte {
+  background: rgba(255, 253, 247, 0.75);
+  border: 1px solid var(--gold-weich);
+  border-radius: 14px;
+  padding: 1.2rem 1.3rem;
+  margin: 1rem 0;
+  box-shadow: 0 2px 10px rgba(44, 42, 58, 0.08);
+}
+
+.regeln li, .zusammenfassung li { margin-bottom: 0.55em; }
+
+.gedicht {
+  margin: 1.2rem auto;
+  max-width: 34em;
+  padding: 1rem 1.4rem;
+  border-left: 4px solid var(--gold);
+  background: rgba(255, 253, 247, 0.6);
+  font-style: italic;
+  font-size: 1.15rem;
+}
+
+.gedicht footer { font-style: normal; font-size: 0.9rem; color: var(--violett); }
+
+.quelle { font-size: 0.85rem; color: var(--violett); text-align: right; }
+
+.aufgabe { font-size: 1.05rem; }
+
+/* ---------- Bild ---------- */
+.bild-rahmen {
+  margin: 1rem 0 0.3rem;
+  border: 10px solid #fffdf7;
+  border-radius: 6px;
+  box-shadow: 0 4px 18px rgba(44, 42, 58, 0.25);
+  background: var(--tinte);
+}
+
+.bild-rahmen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 55vh;   /* passt auch quer auf das Tablet */
+  object-fit: contain;
+}
+
+.bild-ersatz {
+  min-height: 220px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--gold-weich);
+  padding: 2rem;
+}
+
+/* ---------- Buttons & Antwortfelder (Touch) ---------- */
+.btn {
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--papier);
+  background: var(--violett);
+  border: none;
+  border-radius: 12px;
+  padding: 0.85rem 1.4rem;   /* grosse Zielfläche fürs Tablet */
+  min-height: 48px;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn:active { transform: scale(0.97); background: var(--gold); }
+
+.btn.gross {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  margin: 1.4rem auto 0.4rem;
+  font-size: 1.15rem;
+  background: var(--rot-warm);
+}
+
+.antwort {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 0.55rem 0;
+  background: #fffdf7;
+  color: var(--tinte);
+  border: 2px solid var(--gold-weich);
+  border-radius: 12px;
+  padding: 0.9rem 1.1rem;
+  min-height: 52px;
+  font-size: 1.05rem;
+  font-family: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.antwort.gewaehlt { border-color: var(--violett); background: #f1ecf7; }
+.antwort.richtig   { border-color: var(--gruen); background: #e9efe3; }
+.antwort.falsch    { border-color: var(--rot-warm); background: #f5e3dd; animation: wackeln 0.3s; }
+
+@keyframes wackeln {
+  0%, 100% { transform: none; }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+.frage-block { margin: 1.4rem 0; }
+.frage-block p.frage { font-weight: bold; margin-bottom: 0.4rem; }
+
+.rueckmeldung {
+  min-height: 1.4em;
+  font-style: italic;
+  color: var(--gruen);
+  margin-top: 0.3rem;
+}
+
+/* ---------- Ende-Schleier ---------- */
+#endeschleier {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(44, 42, 58, 0.88);
+}
+
+.ende-box {
+  background: var(--papier);
+  border: 3px solid var(--gold);
+  border-radius: 16px;
+  max-width: 420px;
+  margin: 1rem;
+  padding: 1.6rem;
+  text-align: center;
+}
+
+.versteckt { display: none; }
+
+/* kleine Tablets hochformatig: alles darf atmen */
+@media (min-width: 600px) {
+  html { font-size: 18px; }
+  main { padding: 2rem 1.5rem 5rem; }
+}
+
+/* Zuordnungs-Aufgabe: auf breiten Bildschirmen nebeneinander */
+.zuordnung { display: grid; gap: 1.2rem; }
+@media (min-width: 640px) { .zuordnung { grid-template-columns: 1fr 1fr; } }
