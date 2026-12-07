@@ -1,20 +1,26 @@
 # Music project – Escape Room »Nacht im Impressionismus«
 
-Ein kleines Browser-Spiel zu Musik und Kunst im Impressionismus: vier Stationen und ein Finale,
+Ein kleines Browser-Spiel zu Musik und Kunst im Impressionismus: vier Stationen mit je vier Aufgaben und ein Finale,
 15 Minuten Zeit, komplett auf Deutsch und für Tablets mit Touch-Bedienung gebaut.
 
 | Station | Inhalt |
 |---|---|
-| Start | Regeln, kurzes Einstimmungs-Video (YouTube), Timer startet erst per Tippen |
-| 1 | Van Gogh, *Die Sternennacht* (Bild von Wikimedia Commons): Pinselstrich, Turm und Zypresse, Stimmung |
-| 2 | Max Dauthendey, *Die Sommernacht* (aus *Reliquien*, 1897): Zeilen dem Bild zuordnen, Wechsel im Ton |
-| 3 | Debussy, *Clair de lune* (YouTube): Anfang, Mitte, Merkmale impressionistischer Musik |
-| 4 | Vergleich von Bild, Gedicht und Lied: Gemeinsamkeiten und ein echter Unterschied |
+| Start | Regeln, kurzes Einstimmungs-Video (YouTube), die Uhr startet erst per Tippen |
+| 1 | Van Gogh, *Die Sternennacht* (Bild von Wikimedia Commons): Pinselstrich, Turm und Zypresse, Stimmung, Entstehung |
+| 2 | Max Dauthendey, *Die Sommernacht* (aus *Reliquien*, 1897): Zeilen dem Bild zuordnen, Ton, Mond und Mensch, Sinneseindruck |
+| 3 | Debussy, *Clair de lune* (YouTube): Anfang, Mitte, Herkunft des Titels, Merkmale impressionistischer Musik |
+| 4 | Vergleich von Bild, Gedicht und Lied: Gemeinsamkeiten, Mittel zuordnen, historischer Hintergrund, Unterschied |
 | 5 | Restzeit, Schlüsselwort und Zusammenfassung (Industrialisierung, Urbanisierung, Wunsch nach Ruhe) |
 
 **Spielregeln im Code:** Falsche Einzelantworten und falsche Zuordnungen kosten 10 Sekunden, eine falsch
 abgegebene Mehrfachauswahl 15 Sekunden. Jede geschaffte Station liefert einen Buchstaben von »RUHE«.
 Die Werte stehen oben in `public/script.js`.
+
+## Gestaltung
+
+Helle Kacheln auf hellgrauem Grund, Systemschrift (auf Apple-Geräten die dort eingebaute Schrift), große und eng gesetzte
+Überschriften, runde Buttons und Blau als einzige Akzentfarbe. Bewusst weggelassen: Verläufe, Schatten auf Kacheln,
+Einblend-Animationen, Icons und externe Schriften. Die Farben stehen als Variablen oben in `public/style.css`.
 
 ## Projektstruktur
 

@@ -1,209 +1,209 @@
-/* Nacht im Impressionismus – Escape Room
-   Schlicht: warmes Papier, dunkle Tinte, ein Ocker, ein gedämpftes Blau.
-   Keine Verläufe, kein Leuchten. Große Tippflächen für Tablets. */
+/* Nacht im Impressionismus – Gestaltung
+   Ruhig und hell, in der Art moderner Produktseiten: Systemschrift, große enge Überschriften,
+   weiße Kacheln auf hellgrauem Grund, eine einzige Akzentfarbe (Blau), runde Pillen-Buttons.
+   Keine Verläufe, keine Schatten auf Kacheln, keine Einblend-Animationen. Große Tippflächen. */
 
 :root {
-  --papier: #f4efe4;
-  --papier-tief: #ebe3d1;
-  --tinte: #2a2723;
-  --tinte-leise: #6a6358;
-  --linie: #cfc5ae;
-  --ocker: #8f5d14;
-  --blau: #3f566b;
-  --salbei: #4f6642;
-  --salbei-hell: #e1e8d6;
-  --ziegel: #9a4234;
-  --ziegel-hell: #f1ddd5;
+  --grund: #f5f5f7;
+  --kachel: #ffffff;
+  --text: #1d1d1f;
+  --text-leise: #6e6e73;
+  --linie: rgba(0, 0, 0, .1);
+  --blau: #0071e3;
+  --blau-link: #0066cc;
+  --blau-hell: #e8f1fc;
+  --gruen: #248a3d;
+  --gruen-hell: #e6f4ea;
+  --rot: #d70015;
+  --rot-hell: #fdecee;
 
-  --schrift: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
-  --ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --serif: ui-serif, "New York", Georgia, "Times New Roman", serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 
 html {
-  font-size: 18px;
+  font-size: 17px;
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
 }
 
 body {
   margin: 0;
-  background: var(--papier);
-  color: var(--tinte);
+  background: var(--grund);
+  color: var(--text);
   font-family: var(--schrift);
-  line-height: 1.6;
+  line-height: 1.47;
+  letter-spacing: -.01em;
   min-height: 100vh;
   min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
 }
 
 /* ---------- Text ---------- */
-h1, h2, h3 { font-weight: 400; line-height: 1.2; margin: 0 0 .5em; }
-h1 { font-size: clamp(2.1rem, 7vw, 3.1rem); letter-spacing: -.01em; }
-h2 { font-size: clamp(1.45rem, 4.6vw, 1.9rem); margin-top: 1.6em; }
-h3 { font-size: 1.2rem; font-style: italic; margin-top: 2em; }
-section > h2:first-of-type { margin-top: .1em; }
+h1, h2, h3 { margin: 0; font-weight: 600; }
+h1 { font-size: clamp(2.5rem, 8vw, 3.6rem); line-height: 1.07; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.9rem, 5.5vw, 2.6rem); line-height: 1.1; letter-spacing: -.018em; }
+.kachel > h2 { font-size: 1.6rem; margin-bottom: .6rem; }
+h3 { font-size: 1.15rem; line-height: 1.3; margin: 1.6rem 0 .3rem; }
+h3:first-child { margin-top: 0; }
 p { margin: 0 0 1em; }
-.lead { font-size: 1.15rem; }
-.leise { color: var(--tinte-leise); font-size: .95rem; }
-.klein { font: .75rem/1 var(--ui); letter-spacing: .09em; text-transform: uppercase; color: var(--tinte-leise); }
-.etikett {
-  font: .78rem/1 var(--ui);
-  letter-spacing: .12em;
-  text-transform: uppercase;
-  color: var(--ocker);
-  margin: 0 0 .9rem;
-}
-a { color: var(--blau); text-underline-offset: 3px; }
-a:focus-visible, button:focus-visible { outline: 3px solid var(--ocker); outline-offset: 3px; }
+.lead { font-size: clamp(1.15rem, 3vw, 1.35rem); line-height: 1.4; color: var(--text-leise); margin: .9rem auto 0; max-width: 34em; }
+.leise { color: var(--text-leise); }
+.eyebrow { font-size: .95rem; font-weight: 600; color: var(--text-leise); margin: 0 0 .5rem; }
+a { color: var(--blau-link); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--blau); outline-offset: 3px; }
 
 /* ---------- Kopfzeile ---------- */
 #kopf {
   position: sticky; top: 0; z-index: 20;
-  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
-  padding: .6rem 1.1rem;
-  background: var(--papier);
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1rem;
+  padding: .55rem 1.2rem;
+  background: rgba(245, 245, 247, .82);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
   border-bottom: 1px solid var(--linie);
 }
-.kopf-links, .kopf-rechts { display: flex; flex-direction: column; gap: .35rem; }
-.kopf-rechts { align-items: flex-end; }
-#uhr {
-  font-size: 1.9rem; line-height: 1;
-  font-variant-numeric: tabular-nums;
-  transition: color .3s;
-}
-#uhr.knapp { color: var(--ziegel); }
-#uhr.strafe { animation: zittern .4s; color: var(--ziegel); }
-.schluessel { display: flex; gap: .3rem; }
+.kopf-links { font-size: .85rem; color: var(--text-leise); }
+#uhr { font-size: 1.7rem; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -.01em; transition: color .3s; }
+#uhr.knapp { color: var(--rot); }
+#uhr.strafe { animation: zittern .4s; color: var(--rot); }
+.schluessel { display: flex; gap: .3rem; justify-self: end; }
 .slot {
-  width: 1.7rem; height: 2.1rem;
-  display: grid; place-items: center;
-  border-bottom: 2px solid var(--tinte-leise);
-  font-size: 1.35rem; line-height: 1;
+  width: 1.8rem; height: 2.2rem; display: grid; place-items: center;
+  border-radius: 8px; background: rgba(0, 0, 0, .06);
+  font-size: 1.1rem; font-weight: 600; color: #fff;
 }
-.slot.voll::after { content: attr(data-buchstabe); animation: auftauchen .5s; }
+.slot.voll { background: var(--blau); }
+.slot.voll::after { content: attr(data-buchstabe); }
 
 /* ---------- Seitenaufbau ---------- */
-main { max-width: 760px; margin: 0 auto; padding: 1.6rem 1.2rem 4rem; }
+main { max-width: 760px; margin: 0 auto; padding: 0 1.1rem 4.5rem; }
 .station { display: none; }
-.station.aktiv { display: block; animation: auftauchen .4s ease-out; }
+.station.aktiv { display: block; }
 .versteckt { display: none !important; }
+.mitte { text-align: center; margin: 1.2rem 0 0; }
 
-.regeln { padding-left: 1.3rem; margin: 0 0 1rem; }
-.regeln li { margin-bottom: .5rem; padding-left: .2rem; }
+.kopfblock { text-align: center; padding: 3.2rem 0 2rem; }
+
+.kachel { background: var(--kachel); border-radius: 18px; padding: 1.7rem; margin: 0 0 1rem; }
+
+.regeln { margin: 0; padding-left: 1.3rem; }
+.regeln li { margin-bottom: .55rem; padding-left: .2rem; }
+.regeln li:last-child { margin-bottom: 0; }
 
 /* ---------- Bild ---------- */
-.rahmen {
-  margin: 1.2rem 0 .8rem;
-  padding: .8rem;
-  background: #fbf8f1;
-  border: 1px solid var(--linie);
-  box-shadow: 0 2px 10px rgba(60, 45, 20, .12);
-}
-.rahmen img { display: block; width: 100%; height: auto; background: var(--papier-tief); min-height: 8rem; }
-.rahmen figcaption { font: .78rem/1.5 var(--ui); color: var(--tinte-leise); margin-top: .6rem; }
-.bild-fehler { padding: 1.2rem; margin: 0; background: var(--papier-tief); font-style: italic; }
+.bildkachel { margin: 0; background: var(--kachel); border-radius: 18px; overflow: hidden; }
+.bildkachel img { display: block; width: 100%; height: auto; min-height: 8rem; background: var(--grund); }
+.bildkachel figcaption { padding: .9rem 1.2rem 1.1rem; font-size: .8rem; line-height: 1.45; color: var(--text-leise); }
+.bild-fehler { margin: 0; padding: 2rem 1.4rem; text-align: center; color: var(--text-leise); }
 
 /* ---------- Video ---------- */
-.video-rahmen {
-  position: relative; aspect-ratio: 16 / 9;
-  background: var(--tinte);
-  border: 1px solid var(--linie);
-  margin: .8rem 0 .5rem;
-}
+.video-rahmen { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; overflow: hidden; margin-top: 1rem; }
+.kachel > .video-rahmen:first-child { margin-top: 0; }
 .video-rahmen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.quelle { font: .85rem/1.4 var(--ui); margin-bottom: 1.4rem; }
+.quelle { font-size: .85rem; margin: .8rem 0 0; }
 
 /* ---------- Gedicht ---------- */
-.gedicht {
-  margin: 1.4rem 0 2rem;
-  padding: .3rem 0 .3rem 1.2rem;
-  border-left: 3px solid var(--ocker);
-  font-style: italic;
-  font-size: 1.08rem;
-  line-height: 1.75;
-}
-.gedicht p { margin-bottom: 1.1em; }
-.gedicht footer { font: normal .78rem/1.5 var(--ui); color: var(--tinte-leise); }
+.gedicht { margin-left: 0; margin-right: 0; padding: 2rem 1.7rem; }
+.gedicht p { font-family: var(--serif); font-size: 1.28rem; line-height: 1.65; letter-spacing: 0; margin-bottom: 1.3em; }
+.gedicht footer { font-size: .8rem; line-height: 1.45; color: var(--text-leise); padding-top: .9rem; border-top: 1px solid var(--linie); }
 
 /* ---------- Knöpfe ---------- */
 .knopf {
-  font: 500 1rem/1.2 var(--ui);
-  min-height: 3.2rem;
-  padding: .8rem 1.4rem;
-  border: 2px solid var(--blau);
-  border-radius: 6px;
+  font: 400 1.06rem/1.2 var(--schrift);
+  letter-spacing: -.01em;
+  min-height: 3rem;
+  padding: .75rem 1.7rem;
+  border: 0;
+  border-radius: 980px;
   background: var(--blau);
   color: #fff;
   cursor: pointer;
   touch-action: manipulation;
 }
-.knopf:active { transform: translateY(1px); }
-.knopf.gross { display: block; width: 100%; max-width: 22rem; margin: 2rem auto 0; font-size: 1.1rem; }
-.knopf.zweit { background: transparent; color: var(--blau); }
-.knopf:disabled { opacity: .45; cursor: default; }
+.knopf:active { background: #0062c4; }
+.knopf.gross { display: block; margin: 2rem auto 0; min-width: 15rem; font-size: 1.15rem; }
+.knopf.zweit { background: transparent; color: var(--blau-link); box-shadow: inset 0 0 0 1px var(--blau-link); }
+.knopf.zweit:active { background: var(--blau-hell); }
+.knopf:disabled { opacity: .4; cursor: default; }
 
 /* ---------- Aufgaben ---------- */
-.aufgaben { margin-top: 1.6rem; }
-.aufgabe { margin: 0 0 2.4rem; padding-top: 1.2rem; border-top: 1px solid var(--linie); }
-.aufgabe-nr { font: .75rem/1 var(--ui); letter-spacing: .1em; text-transform: uppercase; color: var(--ocker); margin: 0 0 .5rem; }
-.frage { font-size: 1.1rem; margin-bottom: .9rem; }
-.hinweis { font: .85rem/1.4 var(--ui); color: var(--tinte-leise); margin: -.3rem 0 .9rem; }
+.aufgaben { margin-top: 1.4rem; }
+.aufgabe { background: var(--kachel); border-radius: 18px; padding: 1.6rem 1.5rem 1.4rem; margin-bottom: 1rem; }
+.aufgabe-nr { font-size: .85rem; color: var(--text-leise); margin: 0 0 .35rem; }
+.frage { font-size: 1.28rem; line-height: 1.3; font-weight: 600; letter-spacing: -.014em; margin-bottom: 1rem; }
+.hinweis { font-size: .9rem; color: var(--text-leise); margin: -.4rem 0 1rem; }
 
 .antwort {
   display: block; width: 100%;
   min-height: 3.4rem;
-  margin: 0 0 .55rem;
+  margin: 0 0 .5rem;
   padding: .8rem 1rem;
   text-align: left;
-  font: inherit; font-size: 1rem; line-height: 1.4;
-  color: var(--tinte);
-  background: #fbf8f1;
-  border: 1.5px solid var(--linie);
-  border-radius: 6px;
+  font: inherit; font-size: 1rem; line-height: 1.4; letter-spacing: -.01em;
+  color: var(--text);
+  background: var(--grund);
+  border: 0;
+  border-radius: 12px;
   cursor: pointer;
   touch-action: manipulation;
 }
-.antwort[aria-pressed="true"] { border-color: var(--blau); background: #e6ebf0; box-shadow: inset 4px 0 0 var(--blau); }
-.antwort.richtig { border-color: var(--salbei); background: var(--salbei-hell); box-shadow: inset 4px 0 0 var(--salbei); }
-.antwort.falsch { border-color: var(--ziegel); background: var(--ziegel-hell); animation: zittern .4s; }
-.antwort:disabled { cursor: default; }
-.antwort.richtig:disabled { color: var(--tinte); }
+.antwort[aria-pressed="true"] { background: var(--blau-hell); box-shadow: inset 0 0 0 2px var(--blau); }
+.antwort.richtig { background: var(--gruen-hell); box-shadow: inset 0 0 0 2px var(--gruen); }
+.antwort.falsch { background: var(--rot-hell); box-shadow: inset 0 0 0 2px var(--rot); animation: zittern .4s; }
+.antwort:disabled { cursor: default; color: var(--text); }
+.antwort.falsch:disabled { color: var(--text-leise); }
 
-.rueckmeldung { min-height: 1.4em; margin: .5rem 0 0; font-size: .95rem; font-style: italic; }
-.rueckmeldung.gut { color: var(--salbei); }
-.rueckmeldung.schlecht { color: var(--ziegel); }
+.aufgabe > .knopf { margin-top: .6rem; }
+.rueckmeldung { margin: .7rem 0 0; font-size: .95rem; }
+.rueckmeldung:empty { display: none; }
+.rueckmeldung.gut { color: var(--gruen); }
+.rueckmeldung.schlecht { color: var(--rot); }
 
 /* Zuordnung: zwei Spalten ab Tabletbreite */
-.paare { display: grid; gap: 1.2rem; }
-@media (min-width: 640px) { .paare { grid-template-columns: 1fr 1fr; gap: 1.4rem; } }
-.spalte-titel { font: .72rem/1 var(--ui); letter-spacing: .1em; text-transform: uppercase; color: var(--tinte-leise); margin: 0 0 .5rem; }
+.paare { display: grid; gap: 1rem; }
+@media (min-width: 640px) { .paare { grid-template-columns: 1fr 1fr; gap: 1.2rem; } }
+.spalte-titel { font-size: .8rem; font-weight: 600; color: var(--text-leise); margin: 0 0 .5rem; }
 
 /* Weiter */
-.weiter { margin-top: .5rem; padding: 1.2rem; border: 1px solid var(--salbei); background: var(--salbei-hell); }
-.weiter p { margin-bottom: .8rem; }
-.weiter .buchstabe { font-size: 1.6rem; }
-.weiter .knopf { margin-top: .2rem; }
+.weiter { background: var(--gruen-hell); border-radius: 18px; padding: 1.4rem 1.5rem 1.6rem; margin-bottom: 1rem; text-align: center; }
+.weiter p { margin-bottom: .9rem; }
+.weiter .buchstabe { font-size: 2rem; font-weight: 600; margin-left: .3rem; vertical-align: -.1em; }
 
 /* ---------- Finale ---------- */
-.ergebnis { margin: 1.4rem 0; padding: 1.4rem 1.2rem; text-align: center; background: var(--papier-tief); border: 1px solid var(--linie); }
-.zeit-gross { font-size: 3.2rem; line-height: 1; margin-bottom: .4rem; font-variant-numeric: tabular-nums; }
-.wort { letter-spacing: .25em; margin-right: -.25em; }
-.zusammenfassung p { margin-bottom: 1.1em; }
+.ergebnis { text-align: center; padding: 2rem 1.5rem; }
+.zeit-gross { font-size: clamp(3.4rem, 14vw, 5rem); line-height: 1; font-weight: 600; letter-spacing: -.03em; font-variant-numeric: tabular-nums; margin-bottom: .8rem; }
+.wortzeile { margin: 1.1rem 0 0; }
+.wort { letter-spacing: .22em; margin-right: -.22em; }
+.zusammenfassung { padding: 1.9rem 1.7rem; }
+.zusammenfassung p:last-child { margin-bottom: 0; }
 
 /* ---------- Overlays ---------- */
-#lupe { position: fixed; inset: 0; z-index: 40; background: var(--tinte); display: flex; flex-direction: column; }
-#lupe .knopf { align-self: flex-end; margin: .7rem; background: var(--papier); }
+#lupe { position: fixed; inset: 0; z-index: 40; background: #000; display: flex; flex-direction: column; }
+#lupe .knopf { align-self: flex-end; margin: .8rem; background: rgba(255, 255, 255, .16); }
 .lupe-flaeche { flex: 1; overflow: auto; -webkit-overflow-scrolling: touch; }
 .lupe-flaeche img { display: block; width: 190vw; max-width: 2400px; height: auto; }
 
-#ende { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 1.2rem; background: rgba(42, 39, 35, .88); }
-.ende-box { max-width: 26rem; padding: 2rem 1.6rem; text-align: center; background: var(--papier); border: 1px solid var(--linie); }
-.ende-box h2 { margin-top: 0; color: var(--ziegel); }
+#ende {
+  position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 1.2rem;
+  background: rgba(245, 245, 247, .72);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+}
+.ende-box { max-width: 26rem; padding: 2.2rem 1.7rem 2rem; text-align: center; background: var(--kachel); border-radius: 18px; box-shadow: 0 4px 30px rgba(0, 0, 0, .12); }
+.ende-box h2 { font-size: 1.9rem; margin-bottom: .7rem; }
+.ende-box p { color: var(--text-leise); margin-bottom: 0; }
+.ende-box .knopf.gross { margin-top: 1.6rem; min-width: 0; width: 100%; }
 
-/* ---------- Bewegung ---------- */
-@keyframes auftauchen { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+/* ---------- Bewegung (nur als Rückmeldung bei Fehlern) ---------- */
 @keyframes zittern { 0%, 100% { transform: translateX(0); } 25%, 75% { transform: translateX(-5px); } 50% { transform: translateX(5px); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
-@media (min-width: 900px) { html { font-size: 19px; } }
+@media (min-width: 900px) { html { font-size: 18px; } }
+@media (max-width: 480px) {
+  .kachel, .aufgabe { padding-left: 1.2rem; padding-right: 1.2rem; }
+  #kopf { padding: .5rem .8rem; }
+  .slot { width: 1.6rem; }
+}
