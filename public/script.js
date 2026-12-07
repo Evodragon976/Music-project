@@ -24,8 +24,7 @@ const STATIONEN = {
         "Mit weichen, kaum sichtbaren Übergängen, der Himmel wirkt glatt wie Wasser.",
         "Mit flachen Farbflächen, bei denen man gar keinen Pinselstrich sieht."
       ],
-      richtig: 0,
-      erklaerung: "Genau. Der dicke, sichtbare Pinselstrich ist hier das Hauptmittel. Farbpunkte wären Pointillismus, so wie bei Seurat."
+      richtig: 0
     },
     {
       typ: "wahl",
@@ -36,8 +35,7 @@ const STATIONEN = {
         "Der Turm ist klein und steht ruhig im Tal. Die Zypresse ist riesig, fast schwarz und lodert wie eine Flamme nach oben. Die wirkt ziemlich bedrohlich.",
         "Die Zypresse ist hell und leicht, der Turm dunkel und schwer. Wirkt alles ganz freundlich."
       ],
-      richtig: 2,
-      erklaerung: "Richtig. In Südeuropa pflanzt man Zypressen oft auf Friedhöfen. Hier verbindet sie Erde und Himmel und macht die Nacht ein bisschen unheimlich. Der Turm steht dagegen für Geborgenheit."
+      richtig: 2
     },
     {
       typ: "wahl",
@@ -48,8 +46,7 @@ const STATIONEN = {
         "Unten liegt ein stilles Dorf, oben und links ist ordentlich was los. Geborgenheit und Angst in einem Bild.",
         "Eine leere, tote Nacht ohne Licht und ohne Leben."
       ],
-      richtig: 2,
-      erklaerung: "Beides gehört zusammen: Das Bild ist dunkel und trotzdem voller Leben."
+      richtig: 2
     },
     {
       typ: "wahl",
@@ -60,8 +57,7 @@ const STATIONEN = {
         "Nach einem Foto vom Dorf.",
         "Als Auftrag für eine Dorfkirche."
       ],
-      richtig: 1,
-      erklaerung: "Van Gogh hat es im Juni 1889 in Saint-Rémy gemalt, tagsüber und aus der Erinnerung. Die Impressionisten haben meistens direkt vor dem Motiv gemalt. Deshalb zählt er heute als Postimpressionist."
+      richtig: 1
     }
   ],
 
@@ -77,8 +73,7 @@ const STATIONEN = {
         { id: "b", links: "Der dunkle Garten, draus ein kalter Atem weht", rechts: "Die Wirbel am Himmel" },
         { id: "c", links: "Und immer kommt und geht darin der Mond", rechts: "Die Mondsichel mit hellem Hof" },
         { id: "d", links: "Doch auszudenken, daß wir müde einst für immer gehn", rechts: "Die schwarze Zypresse vorn" }
-      ],
-      erklaerung: "Passt alles. »Andachtvoll« klingt nach Kirche und Stille, der »kalte Atem« ist der Wind, und der Mond »kommt und geht« wie das wechselnde Licht. Die Zypresse steht für den Gedanken ans Vergehen, der am Ende des Gedichts kommt."
+      ]
     },
     {
       typ: "wahl",
@@ -89,8 +84,7 @@ const STATIONEN = {
         "Aus der Naturbeschreibung wird plötzlich eine politische Anklage gegen die Stadt.",
         "Erst ein ruhiges, andächtiges Nachtbild. Am Ende kippt es in einen beklemmenden Gedanken an die eigene Vergänglichkeit."
       ],
-      richtig: 3,
-      erklaerung: "Erst schaut der Dichter in den Garten, dann auf sich selbst. Der Mond kommt immer wieder, die Menschen werden müde und gehen. Aus Ruhe wird Angst, ähnlich wie bei Van Gogh."
+      richtig: 3
     },
     {
       typ: "wahl",
@@ -101,8 +95,7 @@ const STATIONEN = {
         "Dem Menschen, der müde wird und irgendwann für immer geht.",
         "Dem Tag, der bald anbricht."
       ],
-      richtig: 2,
-      erklaerung: "Der Mond kommt immer wieder, der Mensch nicht. Genau das macht die letzten zwei Zeilen so schwer."
+      richtig: 2
     },
     {
       typ: "wahl",
@@ -113,8 +106,7 @@ const STATIONEN = {
         "Sehr kühl vom kaltgewordnen Schweiß der Erde.",
         "Unwissend stumm gekommen, unwissend stumm vergehen."
       ],
-      richtig: 2,
-      erklaerung: "Hier geht es um Kälte auf der Haut, nicht um ein Bild vor Augen. Solche Sinneseindrücke nennt man impressionistisch."
+      richtig: 2
     }
   ],
 
@@ -128,8 +120,7 @@ const STATIONEN = {
         "Eine weiche, leise Melodie, die in Bögen steigt und fällt. Darunter laufen gebrochene Akkorde. Klingt weder nach Marsch noch nach Tanz.",
         "Nur eine einzelne Melodielinie, ganz ohne Begleitung."
       ],
-      richtig: 2,
-      erklaerung: "Die Töne gehen hoch und runter, aber nie ruckartig. Man hört eher Licht auf Wasser als eine Handlung."
+      richtig: 2
     },
     {
       typ: "wahl",
@@ -140,8 +131,7 @@ const STATIONEN = {
         "Sie bleibt von der ersten bis zur letzten Note gleich laut und gleich schnell.",
         "Sie wechselt in ein schnelles, tanzbares Finale."
       ],
-      richtig: 0,
-      erklaerung: "Ruhig und trotzdem richtig gefühlvoll. Am Ende verklingt das Stück fast unhörbar. Ein großes Finale gibt es nicht, der Moment geht einfach vorbei."
+      richtig: 0
     },
     {
       typ: "wahl",
@@ -152,8 +142,7 @@ const STATIONEN = {
         "Von einem nächtlichen Spaziergang bei Vollmond, den Debussy in einem Brief beschrieben hat.",
         "Von einem französischen Volkslied."
       ],
-      richtig: 1,
-      erklaerung: "Verlaines Gedicht kam 1869 in der Sammlung »Fêtes galantes« heraus. Debussy hat Verlaine öfter vertont. »Clair de lune« heißt übersetzt »Mondschein«."
+      richtig: 1
     },
     {
       typ: "mehrfach",
@@ -164,8 +153,7 @@ const STATIONEN = {
         { t: "Das Stück malt die Stimmung von Mondschein. Eine Geschichte erzählt es nicht.", r: true },
         { t: "Es ist streng nach der Sonatenform gebaut, wie ein klassischer erster Satz.", r: false },
         { t: "Ein Held kämpft sich durch einen Sturm und gewinnt am Ende.", r: false }
-      ],
-      erklaerung: "Debussy wollte Eindrücke in Klang packen. Den Begriff »Impressionismus« für seine Musik mochte er übrigens selbst nicht."
+      ]
     }
   ],
 
@@ -182,8 +170,7 @@ const STATIONEN = {
         { t: "Sie feiern einen hellen, fröhlichen Sommertag.", r: false },
         { t: "Sie halten sich streng an die Formregeln der Akademie.", r: false },
         { t: "Sie halten ein bestimmtes historisches Ereignis fest.", r: false }
-      ],
-      erklaerung: "Die Industrialisierung kommt in keinem der drei vor. Trotzdem ist sie der Grund für die Sehnsucht: Alle drei sind ein Rückzug aus dem Alltag, ohne ihn anzuprangern."
+      ]
     },
     {
       typ: "paare",
@@ -196,8 +183,7 @@ const STATIONEN = {
         { id: "b", links: "Dauthendeys Gedicht", rechts: "Sinneseindrücke und Wiederholung (»kommt und geht«)" },
         { id: "c", links: "Debussys Lied", rechts: "Weiche Klangfarben und schwebende Harmonien" }
       ],
-      ablenker: ["Ein streng gegliederter Aufbau nach festen Formregeln"],
-      erklaerung: "Gleiches Ziel, drei Handwerke: Pinsel, Wörter, Klang. Der strenge Formaufbau gehört zu der Tradition, von der sich alle drei abgesetzt haben."
+      ablenker: ["Ein streng gegliederter Aufbau nach festen Formregeln"]
     },
     {
       typ: "wahl",
@@ -208,8 +194,7 @@ const STATIONEN = {
         "Landschaften zu malen war verboten, also wichen die Künstler in die Nacht aus.",
         "Die Künstler wollten Fabrikarbeiter politisch aufwiegeln."
       ],
-      richtig: 0,
-      erklaerung: "Wer es sich leisten konnte, suchte Ausgleich in der Natur. Genau dort standen die Staffeleien der Impressionisten."
+      richtig: 0
     },
     {
       typ: "wahl",
@@ -220,8 +205,7 @@ const STATIONEN = {
         "Die Musik erzählt eine Geschichte, das Bild zeigt nur Farben.",
         "Das Bild ist draußen vor der Natur entstanden, die Musik am Klavier nach einem Gemälde."
       ],
-      richtig: 1,
-      erklaerung: "Das Bild hält die innere Unruhe fest, die Musik die Beruhigung. Beide weichen dem Alltag aus: Van Gogh in einen Sturm am Himmel, Debussy in den Mondschein."
+      richtig: 1
     }
   ]
 };
@@ -400,12 +384,12 @@ function bauWahl(wrap, def, nr, idx) {
         fertig = true;
         b.classList.add("richtig");
         buttons.forEach(x => x.disabled = true);
-        sage(m, def.erklaerung, "gut");
+        sage(m, "Richtig", "gut");
         aufgabeFertig(nr, idx);
       } else {
         b.classList.add("falsch");
         b.disabled = true;
-        sage(m, `Leider falsch. ${STRAFE_FALSCH} Sekunden Abzug.`, "schlecht");
+        sage(m, "Falsch", "schlecht");
         strafe(STRAFE_FALSCH);
       }
     });
@@ -422,21 +406,23 @@ function bauMehrfach(wrap, def, nr, idx) {
     b.type = "button";
     b.setAttribute("aria-pressed", "false");
     b._richtig = o.r;
+    b._fest = false; // richtig erkannt und gesperrt
     b.addEventListener("click", () => {
-      if (fertig || beendet) return;
+      if (fertig || beendet || b._fest) return;
       b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") === "true" ? "false" : "true");
       sage(m, "");
     });
     return b;
   });
+  const gewaehlt = b => b._fest || b.getAttribute("aria-pressed") === "true";
   const pruefen = el("button", "knopf", "Prüfen");
   pruefen.type = "button";
   pruefen.addEventListener("click", () => {
     if (fertig || beendet) return;
-    const gewaehlt = buttons.filter(b => b.getAttribute("aria-pressed") === "true");
-    if (gewaehlt.length === 0) { sage(m, "Wähl erstmal mindestens eine Aussage aus.", "schlecht"); return; }
-    const fehler = buttons.filter(b => (b.getAttribute("aria-pressed") === "true") !== b._richtig).length;
-    if (fehler === 0) {
+    if (!buttons.some(gewaehlt)) { sage(m, "Wähl erstmal mindestens eine Aussage aus.", "schlecht"); return; }
+    const fehlend = buttons.filter(b => b._richtig && !gewaehlt(b)).length;
+    const falsch = buttons.filter(b => !b._richtig && gewaehlt(b));
+    if (fehlend === 0 && falsch.length === 0) {
       fertig = true;
       buttons.forEach(b => {
         b.disabled = true;
@@ -444,12 +430,28 @@ function bauMehrfach(wrap, def, nr, idx) {
         if (b._richtig) b.classList.add("richtig");
       });
       pruefen.disabled = true;
-      sage(m, def.erklaerung, "gut");
+      sage(m, "Richtig", "gut");
       aufgabeFertig(nr, idx);
-    } else {
-      sage(m, `Bei ${fehler === 1 ? "einer Aussage" : fehler + " Aussagen"} bist du noch daneben. ${STRAFE_MEHRFACH} Sekunden Abzug.`, "schlecht");
-      strafe(STRAFE_MEHRFACH);
+      return;
     }
+    // Richtige bleiben stehen (grün), falsche springen kurz rot und werden abgewählt.
+    buttons.forEach(b => {
+      if (b._richtig && gewaehlt(b)) {
+        b._fest = true;
+        b.disabled = true;
+        b.setAttribute("aria-pressed", "false");
+        b.classList.add("richtig");
+      }
+    });
+    falsch.forEach(b => {
+      b.classList.add("falsch");
+      setTimeout(() => { b.classList.remove("falsch"); b.setAttribute("aria-pressed", "false"); }, 700);
+    });
+    const teile = [];
+    if (fehlend > 0) teile.push(`${fehlend} ${fehlend === 1 ? "fehlt" : "fehlen"}`);
+    if (falsch.length > 0) teile.push(`${falsch.length} falsch`);
+    sage(m, `Falsch: ${teile.join(", ")}`, "schlecht");
+    strafe(STRAFE_MEHRFACH);
   });
   buttons.forEach(b => wrap.insertBefore(b, m));
   wrap.insertBefore(pruefen, m);
@@ -492,9 +494,9 @@ function bauPaare(wrap, def, nr, idx) {
       [gewaehlt, b].forEach(x => { x.classList.add("richtig"); x.disabled = true; x.setAttribute("aria-pressed", "false"); });
       gewaehlt = null;
       geloest += 1;
-      sage(m, `${geloest} von ${def.paare.length} zugeordnet.`, "gut");
+      sage(m, "Richtig", "gut");
       if (geloest === def.paare.length) {
-        sage(m, def.erklaerung, "gut");
+        sage(m, "Richtig", "gut");
         aufgabeFertig(nr, idx);
       }
     } else {
@@ -502,7 +504,7 @@ function bauPaare(wrap, def, nr, idx) {
       setTimeout(() => b.classList.remove("falsch"), 500);
       gewaehlt.setAttribute("aria-pressed", "false");
       gewaehlt = null;
-      sage(m, `Passt nicht. ${STRAFE_FALSCH} Sekunden Abzug.`, "schlecht");
+      sage(m, "Falsch", "schlecht");
       strafe(STRAFE_FALSCH);
     }
   }));
