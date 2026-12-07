@@ -5,7 +5,7 @@ Ein kleines Browser-Spiel zu Musik und Kunst im Impressionismus: vier Stationen 
 
 | Station | Inhalt |
 |---|---|
-| Start | Regeln, kurzes Einstimmungs-Video (YouTube), die Uhr startet erst per Tippen |
+| Start | Regeln, kurzes Erklärvideo zum Impressionismus (YouTube, laut Titel »Art in a Minute«), die Uhr startet erst per Tippen |
 | 1 | Van Gogh, *Die Sternennacht* (Bild von Wikimedia Commons): Pinselstrich, Turm und Zypresse, Stimmung, Entstehung |
 | 2 | Max Dauthendey, *Die Sommernacht* (aus *Reliquien*, 1897): Zeilen dem Bild zuordnen, Ton, Mond und Mensch, Sinneseindruck |
 | 3 | Debussy, *Clair de lune* (YouTube): Anfang, Mitte, Herkunft des Titels, Merkmale impressionistischer Musik |
@@ -62,7 +62,7 @@ git push origin <dein-branch>
 ## Auf Vercel veröffentlichen
 
 1. Auf vercel.com das GitHub-Repository **Music-project** importieren.
-2. Framework wird als Flask erkannt. Build- und Output-Einstellungen unverändert lassen.
+2. Als Framework **Flask** wählen bzw. prüfen (steht es auf »Other«, wird nichts gebaut und die Seite zeigt 404). Build- und Output-Einstellungen unverändert lassen.
 3. Deploy. Fertig.
 
 ## Medien austauschen
@@ -70,7 +70,9 @@ git push origin <dein-branch>
 In `app.py` im Block `MEDIEN`:
 
 - `einfuehrung_video` / `lied_video`: die YouTube-ID ist der Teil nach `v=` in der Adresse.
-- `bild`: Adresse der Bilddatei. Es gibt eine Reserve-Adresse, falls die erste nicht lädt.
+- `bild`: Liste von Quellen, die der Browser der Reihe nach probiert. Am zuverlässigsten ist eine eigene Datei:
+  Lege das Gemälde als `public/img/sternennacht.jpg` ab, dann wird immer sie benutzt. Fehlt sie, holt der Server
+  das Bild über `/bild` bei Wikimedia, danach greift der Browser direkt auf Wikimedia zu.
 
 ## Quellen
 
@@ -79,4 +81,4 @@ In `app.py` im Block `MEDIEN`:
   Wortlaut leicht ab.
 - Bild: Vincent van Gogh, *Die Sternennacht* (1889), Wikimedia Commons, gemeinfrei.
 - Lied: Debussy, *Clair de lune*, Aufnahme der Chamber Music Society of Lincoln Center auf YouTube.
-- Video: »Kunst des Impressionismus – Claude Monet« (Lars Reimers) auf YouTube.
+- Einführungsvideo: »Art in a Minute: Impressionismus« (Belvedere Museum Wien) auf YouTube. Die genaue Länge wurde nicht geprüft; gedacht ist etwa eine Minute.

@@ -17,35 +17,35 @@ const STATIONEN = {
   1: [
     {
       typ: "wahl",
-      frage: "Der Himmel ist das Unruhigste am Bild. Wie macht Van Gogh die Bewegung sichtbar?",
+      frage: "Der Himmel ist der unruhigste Teil des Bildes. Wie kriegt Van Gogh die Bewegung da rein?",
       optionen: [
-        "Mit langen, gebogenen Pinselstrichen. Sie laufen als Wellen und Spiralen über den Himmel und zeigen den Wind.",
-        "Mit winzigen Farbpunkten, die sich erst aus der Ferne zu Bewegung mischen.",
-        "Mit weichen, kaum sichtbaren Übergängen, die den Himmel glatt wie Wasser wirken lassen.",
-        "Mit flachen Farbblöcken, bei denen man keinen Pinselstrich erkennt."
+        "Mit langen, geschwungenen Pinselstrichen. Sie ziehen als Wellen und Spiralen durch den Himmel, man sieht förmlich den Wind.",
+        "Mit winzigen Farbpunkten, die sich erst aus der Ferne zu einem Bild mischen.",
+        "Mit weichen, kaum sichtbaren Übergängen, der Himmel wirkt glatt wie Wasser.",
+        "Mit flachen Farbflächen, bei denen man gar keinen Pinselstrich sieht."
       ],
       richtig: 0,
-      erklaerung: "Der dicke, sichtbare Pinselstrich ist das Hauptmittel. Den Wind sieht man, er muss nicht erklärt werden. Farbpunkte wären Pointillismus, wie bei Seurat."
+      erklaerung: "Genau. Der dicke, sichtbare Pinselstrich ist hier das Hauptmittel. Farbpunkte wären Pointillismus, so wie bei Seurat."
     },
     {
       typ: "wahl",
-      frage: "Zwei senkrechte Formen stehen im Bild: der Kirchturm unten im Dorf und die Zypresse links vorn. Wie wirken sie?",
+      frage: "Zwei Dinge ragen senkrecht auf: der Kirchturm im Dorf und die dunkle Zypresse links. Wie wirken die beiden?",
       optionen: [
-        "Beide sind gleich groß und gleich ruhig. Sie halten das Bild im Gleichgewicht.",
-        "Der Turm überragt alles und ist das Hauptmotiv. Die Zypresse ist nur Beiwerk am Rand.",
-        "Der Turm ist klein und sitzt ruhig im Tal. Die Zypresse ist riesig, fast schwarz und züngelt wie eine Flamme nach oben. Sie wirkt bedrohlich.",
-        "Die Zypresse ist hell und leicht, der Turm dunkel und schwer. Das wirkt freundlich."
+        "Beide sind gleich groß und gleich ruhig, sie halten das Bild im Gleichgewicht.",
+        "Der Turm ragt über alles hinaus und ist das Hauptmotiv. Die Zypresse ist nur Deko am Rand.",
+        "Der Turm ist klein und steht ruhig im Tal. Die Zypresse ist riesig, fast schwarz und lodert wie eine Flamme nach oben. Die wirkt ziemlich bedrohlich.",
+        "Die Zypresse ist hell und leicht, der Turm dunkel und schwer. Wirkt alles ganz freundlich."
       ],
       richtig: 2,
-      erklaerung: "Zypressen gelten in Südeuropa als Friedhofsbäume. Hier verbindet sie Erde und Himmel und macht die Nacht unheimlich. Der Turm steht für Geborgenheit."
+      erklaerung: "Richtig. In Südeuropa pflanzt man Zypressen oft auf Friedhöfen. Hier verbindet sie Erde und Himmel und macht die Nacht ein bisschen unheimlich. Der Turm steht dagegen für Geborgenheit."
     },
     {
       typ: "wahl",
-      frage: "Wie lässt sich die Stimmung des Bildes am besten beschreiben?",
+      frage: "Wie würdest du die Stimmung des Bildes beschreiben?",
       optionen: [
-        "Ein heiterer, unbeschwerter Abend, an dem alles gleichmäßig leuchtet.",
+        "Ein entspannter, heiterer Abend, bei dem alles gleichmäßig leuchtet.",
         "Eine nüchterne Ansicht eines Dorfes, so genau wie ein Foto.",
-        "Unten liegt ein stilles Dorf, oben und links ist alles in Aufruhr. Geborgenheit und Furcht stehen im selben Bild.",
+        "Unten liegt ein stilles Dorf, oben und links ist ordentlich was los. Geborgenheit und Angst in einem Bild.",
         "Eine leere, tote Nacht ohne Licht und ohne Leben."
       ],
       richtig: 2,
@@ -55,21 +55,21 @@ const STATIONEN = {
       typ: "wahl",
       frage: "Wie ist das Bild entstanden?",
       optionen: [
-        "Vor Ort bei Nacht, mit der Staffelei im Freien.",
-        "Aus dem Gedächtnis, in seinem Zimmer in einer Heilanstalt in Südfrankreich. Der Blick aus dem Fenster mischt sich mit Erfundenem.",
-        "Nach einer Fotografie des Dorfes.",
+        "Direkt vor Ort in der Nacht, mit der Staffelei unter freiem Himmel.",
+        "Aus dem Gedächtnis, in seinem Zimmer in einer Heilanstalt in Südfrankreich. Was er aus dem Fenster sah, mischte sich mit Erfundenem.",
+        "Nach einem Foto vom Dorf.",
         "Als Auftrag für eine Dorfkirche."
       ],
       richtig: 1,
-      erklaerung: "Van Gogh malte es im Juni 1889 in Saint-Rémy, tagsüber und aus der Erinnerung. Die Impressionisten malten meist direkt vor dem Motiv. Deshalb gilt er heute als Postimpressionist."
+      erklaerung: "Van Gogh hat es im Juni 1889 in Saint-Rémy gemalt, tagsüber und aus der Erinnerung. Die Impressionisten haben meistens direkt vor dem Motiv gemalt. Deshalb zählt er heute als Postimpressionist."
     }
   ],
 
   2: [
     {
       typ: "paare",
-      frage: "Ordne jeder Zeile das Bildelement zu, das am besten passt.",
-      hinweis: "Tippe erst eine Zeile an, dann das Element. Achte auf einzelne Wörter: »andachtvoll«, »Atem«, »kommt und geht«, »für immer«.",
+      frage: "Ordne jeder Gedichtzeile das Bildelement zu, das am besten passt.",
+      hinweis: "Tipp erst eine Zeile an, dann das Element. Achte auf einzelne Wörter: »andachtvoll«, »Atem«, »kommt und geht«, »für immer«.",
       titelLinks: "Gedichtzeile",
       titelRechts: "Bildelement",
       zitat: true,
@@ -79,35 +79,35 @@ const STATIONEN = {
         { id: "c", links: "Und immer kommt und geht darin der Mond", rechts: "Die Mondsichel mit hellem Hof" },
         { id: "d", links: "Doch auszudenken, daß wir müde einst für immer gehn", rechts: "Die schwarze Zypresse vorn" }
       ],
-      erklaerung: "Alles passt. »Andachtvoll« klingt nach Kirche und Stille, der »kalte Atem« ist der Wind, und der Mond »kommt und geht« wie das wechselnde Licht. Die Zypresse steht für den Gedanken ans Vergehen, der im Gedicht zuletzt kommt."
+      erklaerung: "Passt alles. »Andachtvoll« klingt nach Kirche und Stille, der »kalte Atem« ist der Wind, und der Mond »kommt und geht« wie das wechselnde Licht. Die Zypresse steht für den Gedanken ans Vergehen, der am Ende des Gedichts kommt."
     },
     {
       typ: "wahl",
-      frage: "Wie verändert sich der Ton von der ersten zur zweiten Strophe?",
+      frage: "Wie verändert sich die Stimmung von der ersten zur zweiten Strophe?",
       optionen: [
-        "Das Gedicht bleibt von der ersten bis zur letzten Zeile ein heiteres Naturbild.",
-        "Es beginnt düster und endet mit einem Sonnenaufgang voller Hoffnung.",
-        "Aus der Naturbeschreibung wird eine politische Anklage gegen die Stadt.",
-        "Es beginnt als ruhiges, andächtiges Nachtbild. Am Ende kippt es in einen beklemmenden Gedanken an die eigene Vergänglichkeit."
+        "Das Gedicht bleibt von vorn bis hinten ein heiteres Naturbild.",
+        "Es startet düster und endet mit einem hoffnungsvollen Sonnenaufgang.",
+        "Aus der Naturbeschreibung wird plötzlich eine politische Anklage gegen die Stadt.",
+        "Erst ein ruhiges, andächtiges Nachtbild. Am Ende kippt es in einen beklemmenden Gedanken an die eigene Vergänglichkeit."
       ],
       richtig: 3,
-      erklaerung: "Erst schaut der Dichter in den Garten, dann auf sich selbst. Der Mond kommt immer wieder, die Menschen werden müde und gehen. Aus Ruhe wird Furcht, ähnlich wie bei Van Gogh."
+      erklaerung: "Erst schaut der Dichter in den Garten, dann auf sich selbst. Der Mond kommt immer wieder, die Menschen werden müde und gehen. Aus Ruhe wird Angst, ähnlich wie bei Van Gogh."
     },
     {
       typ: "wahl",
       frage: "In der zweiten Strophe »wird nicht müde« der Mond. Wem stellt der Dichter ihn gegenüber?",
       optionen: [
-        "Den Sternen, die nach und nach erlöschen.",
+        "Den Sternen, die nach und nach ausgehen.",
         "Dem Garten, der im Herbst verdorrt.",
-        "Dem Menschen, der müde wird und für immer geht.",
+        "Dem Menschen, der müde wird und irgendwann für immer geht.",
         "Dem Tag, der bald anbricht."
       ],
       richtig: 2,
-      erklaerung: "Der Mond kehrt immer wieder, der Mensch nicht. Diese Spannung macht die letzten beiden Zeilen so schwer."
+      erklaerung: "Der Mond kommt immer wieder, der Mensch nicht. Genau das macht die letzten zwei Zeilen so schwer."
     },
     {
       typ: "wahl",
-      frage: "Welche Zeile beschreibt vor allem etwas, das man spürt, und weniger etwas, das man sieht?",
+      frage: "Welche Zeile beschreibt eher etwas, das man spürt, und weniger etwas, das man sieht?",
       optionen: [
         "Derselbe Mond, der all die großen Bäume klein gesehen,",
         "Und immer kommt und geht darin der Mond",
@@ -115,83 +115,83 @@ const STATIONEN = {
         "Unwissend stumm gekommen, unwissend stumm vergehen."
       ],
       richtig: 2,
-      erklaerung: "Hier geht es um Kälte auf der Haut, nicht um ein Bild vor Augen. Solche Sinneseindrücke gehören zu dem, was man impressionistisch nennt."
+      erklaerung: "Hier geht es um Kälte auf der Haut, nicht um ein Bild vor Augen. Solche Sinneseindrücke nennt man impressionistisch."
     }
   ],
 
   3: [
     {
       typ: "wahl",
-      frage: "Hör die ersten ein, zwei Minuten. Was fällt am Anfang auf?",
+      frage: "Hör in die ersten ein, zwei Minuten rein. Was fällt dir am Anfang auf?",
       optionen: [
-        "Ein treibender Dreiertakt wie bei einem Walzer.",
+        "Ein treibender Dreiertakt, fast wie ein Walzer.",
         "Ein kurzes, hart angeschlagenes Motiv, das sich ständig wiederholt.",
-        "Eine weiche, leise Melodie, die in Bögen steigt und fällt. Darunter laufen gebrochene Akkorde. Es klingt weder nach Marsch noch nach Tanz.",
-        "Eine einzelne Melodielinie ganz ohne Begleitung."
+        "Eine weiche, leise Melodie, die in Bögen steigt und fällt. Darunter laufen gebrochene Akkorde. Klingt weder nach Marsch noch nach Tanz.",
+        "Nur eine einzelne Melodielinie, ganz ohne Begleitung."
       ],
       richtig: 2,
       erklaerung: "Die Töne gehen hoch und runter, aber nie ruckartig. Man hört eher Licht auf Wasser als eine Handlung."
     },
     {
       typ: "wahl",
-      frage: "In der Mitte wird die Musik bewegter. Die Begleitung rollt in Wellen über die Tasten. Wie geht es weiter?",
+      frage: "In der Mitte wird die Musik bewegter, die Begleitung rollt in Wellen über die Tasten. Wie geht's weiter?",
       optionen: [
-        "Sie steigert sich bis zu einem emotionalen Höhepunkt und kehrt dann in die leise Stimmung vom Anfang zurück.",
+        "Sie steigert sich bis zu einem emotionalen Höhepunkt und kommt dann wieder in die leise Stimmung vom Anfang zurück.",
         "Sie bricht plötzlich ab und endet mit einem lauten Schlussakkord.",
         "Sie bleibt von der ersten bis zur letzten Note gleich laut und gleich schnell.",
-        "Sie geht in ein schnelles, tänzerisches Finale über."
+        "Sie wechselt in ein schnelles, tanzbares Finale."
       ],
       richtig: 0,
-      erklaerung: "Ruhig und trotzdem stark gefühlt. Am Ende verklingt das Stück fast unhörbar. Einen großen Schluss gibt es nicht, der Augenblick geht einfach vorbei."
+      erklaerung: "Ruhig und trotzdem richtig gefühlvoll. Am Ende verklingt das Stück fast unhörbar. Ein großes Finale gibt es nicht, der Moment geht einfach vorbei."
     },
     {
       typ: "wahl",
       frage: "Woher hat das Stück seinen Namen?",
       optionen: [
-        "Von einem Gemälde Claude Monets.",
+        "Von einem Gemälde von Claude Monet.",
         "Von einem Gedicht des französischen Dichters Paul Verlaine, das »Clair de lune« heißt.",
-        "Von einem Spaziergang Debussys bei Vollmond, den er in einem Brief beschrieb.",
+        "Von einem nächtlichen Spaziergang bei Vollmond, den Debussy in einem Brief beschrieben hat.",
         "Von einem französischen Volkslied."
       ],
       richtig: 1,
-      erklaerung: "Verlaines Gedicht erschien 1869 in der Sammlung »Fêtes galantes«. Debussy hat Verlaine mehrfach vertont. »Clair de lune« heißt übersetzt »Mondschein«."
+      erklaerung: "Verlaines Gedicht kam 1869 in der Sammlung »Fêtes galantes« heraus. Debussy hat Verlaine öfter vertont. »Clair de lune« heißt übersetzt »Mondschein«."
     },
     {
       typ: "mehrfach",
       frage: "Warum zählt man das Stück zur impressionistischen Musik?",
-      hinweis: "Mehrere Antworten stimmen. Wähle alle richtigen und tippe dann auf »Prüfen«.",
+      hinweis: "Mehrere Antworten stimmen. Wähl alle richtigen aus und tipp dann auf »Prüfen«.",
       optionen: [
-        { t: "Klangfarbe und Stimmung sind wichtiger als ein klarer Handlungsverlauf.", r: true },
-        { t: "Die Harmonien schweben. Akkorde stehen eher wie Farben nebeneinander, als dass sie streng aufgelöst werden.", r: true },
-        { t: "Das Stück malt die Stimmung eines Mondscheins. Eine Geschichte erzählt es nicht.", r: true },
+        { t: "Klangfarbe und Stimmung sind wichtiger als eine klare Handlung.", r: true },
+        { t: "Die Harmonien schweben. Akkorde stehen eher wie Farben nebeneinander, statt streng aufgelöst zu werden.", r: true },
+        { t: "Das Stück malt die Stimmung von Mondschein. Eine Geschichte erzählt es nicht.", r: true },
         { t: "Es ist streng nach der Sonatenform gebaut, wie ein klassischer erster Satz.", r: false },
-        { t: "Ein Held kämpft sich durch einen Sturm und siegt am Ende.", r: false }
+        { t: "Ein Held kämpft sich durch einen Sturm und gewinnt am Ende.", r: false }
       ],
-      erklaerung: "Debussy wollte Eindrücke in Klang fassen. Den Begriff »Impressionismus« für seine Musik mochte er selbst allerdings nicht."
+      erklaerung: "Debussy wollte Eindrücke in Klang packen. Den Begriff »Impressionismus« für seine Musik mochte er übrigens selbst nicht."
     }
   ],
 
   4: [
     {
       typ: "mehrfach",
-      frage: "Welche Aussagen gelten für Bild, Gedicht und Klavierstück gleichermaßen?",
-      hinweis: "Vier Aussagen stimmen. Prüf jede einzeln.",
+      frage: "Welche Aussagen stimmen für Bild, Gedicht und Klavierstück gleichermaßen?",
+      hinweis: "Vier Aussagen stimmen. Check jede einzeln.",
       optionen: [
-        { t: "Sie halten einen Augenblick und eine Stimmung fest. Eine Handlung erzählen sie nicht.", r: true },
-        { t: "Sie führen weg von Lärm und Hektik der Stadt, hin zu Nacht, Natur und Stille.", r: true },
-        { t: "Sie wollen nichts politisch durchsetzen. Sie wirken über Eindruck und Gefühl.", r: true },
-        { t: "Das persönliche Empfinden zählt mehr als eine genaue Abbildung der Wirklichkeit.", r: true },
+        { t: "Alle drei halten einen Augenblick und eine Stimmung fest. Eine Handlung erzählen sie nicht.", r: true },
+        { t: "Alle drei führen weg von Lärm und Hektik der Stadt, hin zu Nacht, Natur und Stille.", r: true },
+        { t: "Keins davon will politisch etwas durchsetzen. Sie wirken über Eindruck und Gefühl.", r: true },
+        { t: "Das persönliche Empfinden ist wichtiger als eine genaue Abbildung der Wirklichkeit.", r: true },
         { t: "Sie zeigen Fabriken, Bahnhöfe und Arbeiter der Industrialisierung.", r: false },
-        { t: "Sie feiern einen hellen, heiteren Sommertag.", r: false },
-        { t: "Sie folgen streng den Formregeln der Akademie.", r: false },
+        { t: "Sie feiern einen hellen, fröhlichen Sommertag.", r: false },
+        { t: "Sie halten sich streng an die Formregeln der Akademie.", r: false },
         { t: "Sie halten ein bestimmtes historisches Ereignis fest.", r: false }
       ],
-      erklaerung: "Die Industrialisierung taucht in keinem der drei Werke auf. Trotzdem ist sie der Grund für die Sehnsucht: Alle drei sind ein Rückzug aus dem Alltag, ohne ihn anzuklagen."
+      erklaerung: "Die Industrialisierung kommt in keinem der drei vor. Trotzdem ist sie der Grund für die Sehnsucht: Alle drei sind ein Rückzug aus dem Alltag, ohne ihn anzuprangern."
     },
     {
       typ: "paare",
-      frage: "Jedes Werk hält den Augenblick mit anderen Mitteln fest. Ordne zu.",
-      hinweis: "Tippe erst ein Werk an, dann das passende Mittel. Eines der Mittel gehört zu keinem der drei.",
+      frage: "Jedes Werk hält den Augenblick auf seine eigene Art fest. Ordne zu.",
+      hinweis: "Tipp erst ein Werk an, dann das passende Mittel. Eins der Mittel passt zu keinem der drei.",
       titelLinks: "Werk",
       titelRechts: "Mittel",
       zitat: false,
@@ -201,28 +201,28 @@ const STATIONEN = {
         { id: "c", links: "Debussys Lied", rechts: "Weiche Klangfarben und schwebende Harmonien" }
       ],
       ablenker: ["Ein streng gegliederter Aufbau nach festen Formregeln"],
-      erklaerung: "Dasselbe Ziel, drei Handwerke: Pinsel, Wörter, Klang. Der strenge Formaufbau gehört zur Tradition, von der sich alle drei abgesetzt haben."
+      erklaerung: "Gleiches Ziel, drei Handwerke: Pinsel, Wörter, Klang. Der strenge Formaufbau gehört zu der Tradition, von der sich alle drei abgesetzt haben."
     },
     {
       typ: "wahl",
       frage: "Warum wurde Ruhe um 1890 zur Sehnsucht?",
       optionen: [
-        "Industrialisierung und Urbanisierung: Fabriken, Eisenbahnen und schnell wachsende Städte machten das Leben lauter, schneller und enger.",
-        "Es gab keine technischen Neuerungen mehr, und den Künstlern wurde langweilig.",
-        "Landschaften zu malen war verboten, deshalb wichen die Künstler in die Nacht aus.",
-        "Die Künstler wollten Fabrikarbeiter politisch mobilisieren."
+        "Industrialisierung und Urbanisierung: Fabriken, Eisenbahnen und schnell wachsende Städte machten das Leben lauter, hektischer und enger.",
+        "Es gab keine technischen Neuerungen mehr und den Künstlern war langweilig.",
+        "Landschaften zu malen war verboten, also wichen die Künstler in die Nacht aus.",
+        "Die Künstler wollten Fabrikarbeiter politisch aufwiegeln."
       ],
       richtig: 0,
       erklaerung: "Wer es sich leisten konnte, suchte Ausgleich in der Natur. Genau dort standen die Staffeleien der Impressionisten."
     },
     {
       typ: "wahl",
-      frage: "Bild und Lied suchen beide Ruhe. Worin unterscheiden sie sich am deutlichsten?",
+      frage: "Bild und Lied suchen beide Ruhe. Wo liegt der größte Unterschied?",
       optionen: [
         "Van Gogh will politisch überzeugen, Debussy nicht.",
-        "Van Goghs Himmel ist aufgewühlt und unruhig. Debussys Stück bleibt im Ganzen sanft und führt eher in die Stille hinein.",
+        "Van Goghs Himmel ist aufgewühlt und unruhig. Debussys Stück bleibt im Ganzen sanft und zieht einen eher in die Stille hinein.",
         "Die Musik erzählt eine Geschichte, das Bild zeigt nur Farben.",
-        "Das Bild entstand im Freien vor der Natur, die Musik am Klavier nach einem Gemälde."
+        "Das Bild ist draußen vor der Natur entstanden, die Musik am Klavier nach einem Gemälde."
       ],
       richtig: 1,
       erklaerung: "Das Bild hält die innere Unruhe fest, die Musik die Beruhigung. Beide weichen dem Alltag aus: Van Gogh in einen Sturm am Himmel, Debussy in den Mondschein."
@@ -308,8 +308,8 @@ function zeitAbgelaufen() {
   entladeVideos();
   const geschafft = Object.keys(STATIONEN).filter(n => erledigt[n] && erledigt[n].size === STATIONEN[n].length).length;
   $("#ende-text").textContent = geschafft === 0
-    ? "Keine Station geschafft. Versuch es noch einmal, diesmal mit etwas mehr Ruhe."
-    : `Du hast ${geschafft} von 4 Stationen geschafft. Versuch es gleich noch einmal.`;
+    ? "Keine Station geschafft. Probier's nochmal, diesmal mit etwas mehr Ruhe."
+    : `Du hast ${geschafft} von 4 Stationen geschafft. Probier's gleich nochmal.`;
   $("#ende").classList.remove("versteckt");
 }
 
@@ -343,7 +343,7 @@ function stationFertig(nr) {
   const weiter = $(`#weiter-s${nr}`);
   weiter.replaceChildren();
   const p = el("p");
-  p.append("Station geschafft. Dein Buchstabe:");
+  p.append("Station geknackt. Dein Buchstabe:");
   p.append(el("strong", "buchstabe", BUCHSTABEN[nr - 1]));
   weiter.append(p);
   const knopf = el("button", "knopf", nr === 4 ? "Zum Finale" : `Weiter zu Station ${nr + 1}`);
@@ -367,8 +367,8 @@ function finale() {
   $("#zeit-gross").textContent = formatiere(rest);
   const gebraucht = formatiere(DAUER_SEK - rest);
   $("#zeit-text").textContent = strafSek > 0
-    ? `Du warst nach ${gebraucht} draußen. Falsche Antworten haben dich ${strafSek} Sekunden gekostet.`
-    : `Du warst nach ${gebraucht} draußen, ohne einen einzigen Fehler.`;
+    ? `Du hast ${gebraucht} gebraucht. Durch falsche Antworten sind ${strafSek} Sekunden draufgegangen.`
+    : `Du hast ${gebraucht} gebraucht und dich kein einziges Mal geirrt. Stark.`;
 }
 
 /* ------------------------------------------------------------------ Aufgabentypen */
@@ -410,7 +410,7 @@ function bauWahl(wrap, def, nr, idx) {
       } else {
         b.classList.add("falsch");
         b.disabled = true;
-        sage(m, `Das stimmt nicht. ${STRAFE_FALSCH} Sekunden Abzug.`, "schlecht");
+        sage(m, `Leider falsch. ${STRAFE_FALSCH} Sekunden Abzug.`, "schlecht");
         strafe(STRAFE_FALSCH);
       }
     });
@@ -439,7 +439,7 @@ function bauMehrfach(wrap, def, nr, idx) {
   pruefen.addEventListener("click", () => {
     if (fertig || beendet) return;
     const gewaehlt = buttons.filter(b => b.getAttribute("aria-pressed") === "true");
-    if (gewaehlt.length === 0) { sage(m, "Wähl zuerst mindestens eine Aussage aus.", "schlecht"); return; }
+    if (gewaehlt.length === 0) { sage(m, "Wähl erstmal mindestens eine Aussage aus.", "schlecht"); return; }
     const fehler = buttons.filter(b => (b.getAttribute("aria-pressed") === "true") !== b._richtig).length;
     if (fehler === 0) {
       fertig = true;
@@ -452,7 +452,7 @@ function bauMehrfach(wrap, def, nr, idx) {
       sage(m, def.erklaerung, "gut");
       aufgabeFertig(nr, idx);
     } else {
-      sage(m, `Bei ${fehler === 1 ? "einer Aussage" : fehler + " Aussagen"} liegst du noch falsch. ${STRAFE_MEHRFACH} Sekunden Abzug.`, "schlecht");
+      sage(m, `Bei ${fehler === 1 ? "einer Aussage" : fehler + " Aussagen"} bist du noch daneben. ${STRAFE_MEHRFACH} Sekunden Abzug.`, "schlecht");
       strafe(STRAFE_MEHRFACH);
     }
   });
@@ -492,7 +492,7 @@ function bauPaare(wrap, def, nr, idx) {
 
   rechts.forEach(b => b.addEventListener("click", () => {
     if (beendet || b.disabled) return;
-    if (!gewaehlt) { sage(m, `Tipp zuerst ${def.zitat ? "eine Zeile" : "ein Werk"} an.`, "schlecht"); return; }
+    if (!gewaehlt) { sage(m, `Tipp erstmal ${def.zitat ? "eine Zeile" : "ein Werk"} an.`, "schlecht"); return; }
     if (b.dataset.id && gewaehlt.dataset.id === b.dataset.id) {
       [gewaehlt, b].forEach(x => { x.classList.add("richtig"); x.disabled = true; x.setAttribute("aria-pressed", "false"); });
       gewaehlt = null;
@@ -507,7 +507,7 @@ function bauPaare(wrap, def, nr, idx) {
       setTimeout(() => b.classList.remove("falsch"), 500);
       gewaehlt.setAttribute("aria-pressed", "false");
       gewaehlt = null;
-      sage(m, `Das passt nicht. ${STRAFE_FALSCH} Sekunden Abzug.`, "schlecht");
+      sage(m, `Passt nicht. ${STRAFE_FALSCH} Sekunden Abzug.`, "schlecht");
       strafe(STRAFE_FALSCH);
     }
   }));
@@ -561,12 +561,15 @@ function starteSpiel() {
 function initBild() {
   const bild = $("#bild");
   const fehler = $("#bild-fehler");
-  let reserveVersucht = false;
+  let quellen = [];
+  try { quellen = JSON.parse(bild.dataset.quellen || "[]"); } catch (e) { quellen = []; }
+  let nr = Math.max(0, quellen.indexOf(bild.getAttribute("src")));
 
+  // Jede Quelle der Reihe nach probieren; erst wenn alle scheitern, kommt die Fehlermeldung.
   const fehlgeschlagen = () => {
-    if (!reserveVersucht && bild.dataset.reserve) {
-      reserveVersucht = true;
-      bild.src = bild.dataset.reserve;
+    nr += 1;
+    if (nr < quellen.length) {
+      bild.src = quellen[nr];
     } else {
       bild.classList.add("versteckt");
       fehler.classList.remove("versteckt");
