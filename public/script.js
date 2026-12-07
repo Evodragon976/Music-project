@@ -69,7 +69,6 @@ const STATIONEN = {
     {
       typ: "paare",
       frage: "Ordne jeder Gedichtzeile das Bildelement zu, das am besten passt.",
-      hinweis: "Tipp erst eine Zeile an, dann das Element. Achte auf einzelne Wörter: »andachtvoll«, »Atem«, »kommt und geht«, »für immer«.",
       titelLinks: "Gedichtzeile",
       titelRechts: "Bildelement",
       zitat: true,
@@ -159,7 +158,6 @@ const STATIONEN = {
     {
       typ: "mehrfach",
       frage: "Warum zählt man das Stück zur impressionistischen Musik?",
-      hinweis: "Mehrere Antworten stimmen. Wähl alle richtigen aus und tipp dann auf »Prüfen«.",
       optionen: [
         { t: "Klangfarbe und Stimmung sind wichtiger als eine klare Handlung.", r: true },
         { t: "Die Harmonien schweben. Akkorde stehen eher wie Farben nebeneinander, statt streng aufgelöst zu werden.", r: true },
@@ -175,7 +173,6 @@ const STATIONEN = {
     {
       typ: "mehrfach",
       frage: "Welche Aussagen stimmen für Bild, Gedicht und Klavierstück gleichermaßen?",
-      hinweis: "Vier Aussagen stimmen. Check jede einzeln.",
       optionen: [
         { t: "Alle drei halten einen Augenblick und eine Stimmung fest. Eine Handlung erzählen sie nicht.", r: true },
         { t: "Alle drei führen weg von Lärm und Hektik der Stadt, hin zu Nacht, Natur und Stille.", r: true },
@@ -191,7 +188,6 @@ const STATIONEN = {
     {
       typ: "paare",
       frage: "Jedes Werk hält den Augenblick auf seine eigene Art fest. Ordne zu.",
-      hinweis: "Tipp erst ein Werk an, dann das passende Mittel. Eins der Mittel passt zu keinem der drei.",
       titelLinks: "Werk",
       titelRechts: "Mittel",
       zitat: false,
@@ -376,7 +372,6 @@ function aufgabenKopf(box, i, gesamt, def) {
   const wrap = el("div", "aufgabe");
   wrap.append(el("p", "aufgabe-nr", `Aufgabe ${i + 1} von ${gesamt}`));
   wrap.append(el("p", "frage", def.frage));
-  if (def.hinweis) wrap.append(el("p", "hinweis", def.hinweis));
   box.append(wrap);
   return wrap;
 }
