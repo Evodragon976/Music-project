@@ -1,10 +1,10 @@
-"""Escape-Room-Spiel 'Musik und Kunst im Impressionismus'.
+"""Flask App für Escape Room 'Nacht im Impressionismus'.
 
-Leichtgewichtiges Flask-Setup, bewusst so geschnitten, dass es ohne
-Zusatzkonfiguration auf Vercel (Python-Serverless) läuft:
-Die Spiellogik liegt komplett im Frontend, Flask liefert nur die Seite aus.
+Struktur so gehalten, dass sie auf Vercel (Python Serverless) ohne Anpassungen läuft:
+- Keine DB, keine Sessions, State nur clientseitig.
+- Statische Dateien unter /static, Templates unter /templates.
+- Einziger Endpunkt '/' rendert das Spiel.
 """
-
 from flask import Flask, render_template
 
 app = Flask(
@@ -22,10 +22,9 @@ def index():
 
 @app.route("/health")
 def health():
-    """Kleiner Endpunkt für Deployment-Checks."""
-    return {"status": "läuft"}
+    return {"status": "ok"}
 
 
 if __name__ == "__main__":
-    # Nur für lokale Entwicklung; auf Vercel kümmert sich der Server darum.
-    app.run(debug=True, port=5000)
+    # Lokal: python app.py  -> http://127.0.0.1:5000
+    app.run(debug=True, host="0.0.0.0", port=5000)
