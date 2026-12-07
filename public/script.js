@@ -346,7 +346,7 @@ function stationFertig(nr) {
   p.append("Station geknackt. Dein Buchstabe:");
   p.append(el("strong", "buchstabe", BUCHSTABEN[nr - 1]));
   weiter.append(p);
-  const knopf = el("button", "knopf", nr === 4 ? "Zum Finale" : `Weiter zu Station ${nr + 1}`);
+  const knopf = el("button", "knopf", nr === 4 ? "Beenden" : `Weiter zu Station ${nr + 1}`);
   knopf.type = "button";
   knopf.addEventListener("click", () => nr === 4 ? finale() : zeigeStation(nr + 1));
   weiter.append(knopf);
