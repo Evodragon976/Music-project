@@ -2,163 +2,201 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Nacht im Impressionismus — Escape Room</title>
-  <link rel="stylesheet" href="/static/style.css?v=20261207">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4efe4">
+  <title>Nacht im Impressionismus – Escape Room</title>
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 
-  <!-- Timer-Leiste, fest oben -->
-  <header id="kopfzeile" class="versteckt" role="banner">
-    <div id="timer" aria-live="polite" aria-label="Verbleibende Zeit">15:00</div>
-    <div id="station-anzeige" aria-label="Aktuelle Station">Start</div>
+  <!-- Kopfzeile mit Uhr und Schlüsselwort (erst nach dem Start sichtbar) -->
+  <header id="kopf" class="versteckt">
+    <div class="kopf-links">
+      <span id="stationsanzeige" class="klein">Station 1 von 5</span>
+      <span id="uhr" role="timer" aria-label="Verbleibende Zeit">15:00</span>
+    </div>
+    <div class="kopf-rechts" aria-label="Gesammeltes Schlüsselwort">
+      <span class="klein">Schlüsselwort</span>
+      <span id="schluessel" class="schluessel">
+        <span class="slot" data-buchstabe="R"></span>
+        <span class="slot" data-buchstabe="U"></span>
+        <span class="slot" data-buchstabe="H"></span>
+        <span class="slot" data-buchstabe="E"></span>
+      </span>
+    </div>
   </header>
 
-  <main id="buehne" role="main">
+  <main>
 
-    <!-- ============ START ============ -->
+    <!-- ===================== START ===================== -->
     <section id="start" class="station aktiv" aria-labelledby="start-titel">
-      <header class="station-header">
-        <h1 id="start-titel">Flucht in die Nacht</h1>
-        <p class="untertitel">Ein Escape Room aus Malerei, Dichtung und Musik — Impressionismus &amp; seine Freunde</p>
-      </header>
+      <p class="etikett">Escape Room · ca. 15 Minuten</p>
+      <h1 id="start-titel">Nacht im Impressionismus</h1>
+      <p class="lead">
+        Ein Bild, ein Gedicht, ein Klavierstück. Alle drei entstanden im
+        selben Jahrzehnt, und alle drei suchen etwas, das im Lärm des
+        19. Jahrhunderts knapp wurde: Ruhe.
+      </p>
 
-      <div class="karte start-karte">
-        <h2>Willkommen</h2>
-        <p>
-          Die Uhr ist auf 15 Minuten gestellt. In dieser Zeit durchquerst du
-          fünf Stationen. Jede Station fordert dich auf, genau hinzusehen,
-          hinzuhören, nachzudenken — nicht zu raten.
-        </p>
+      <h2>So läuft es</h2>
+      <ol class="regeln">
+        <li>Du hast <strong>15 Minuten</strong> für vier Stationen. Die Uhr läuft erst, wenn du unten auf »Spiel starten« tippst.</li>
+        <li>Eine Station ist geschafft, wenn alle ihre Aufgaben stimmen. Dann bekommst du einen Buchstaben des Schlüsselworts.</li>
+        <li>Wer nur rät, verliert Zeit: Jede falsche Antwort kostet <strong>10 bis 15 Sekunden</strong>.</li>
+        <li>Läuft die Uhr ab, ist die Tür zu. Dann beginnt ihr von vorn.</li>
+      </ol>
 
-        <ul class="regeln">
-          <li>Alles läuft per Touch — keine Maus nötig.</li>
-          <li>Eine Station gilt als gelöst, wenn <strong>alle</strong> Aufgaben richtig sind.</li>
-          <li>Der Countdown läuft unerbittlich. Bei 00:00 ist die Nacht vorbei.</li>
-        </ul>
-
-        <div class="vorschau">
-          <h3>Was dich erwartet</h3>
-          <ol>
-            <li><strong>Bild:</strong> Van Goghs »Sternennacht« — was zeigt sie wirklich?</li>
-            <li><strong>Gedicht:</strong> Max Dauthendeys »Sommernacht« — Zeilen dem Bild zuordnen.</li>
-            <li><strong>Musik:</strong> Debussys »Clair de Lune« — anhören &amp; analysieren.</li>
-            <li><strong>Verknüpfung:</strong> Was verbindet Bild, Wort, Klang?</li>
-            <li><strong>Finale:</strong> Deine Zeit &amp; was der Impressionismus heute noch bedeutet.</li>
-          </ol>
-        </div>
-
-        <button class="btn gross" id="btn-start" type="button">In die Nacht eintreten</button>
+      <h2>Zur Einstimmung</h2>
+      <p class="leise">Ein kurzes Video vorab. Das ist freiwillig, und die Uhr steht dabei noch still.</p>
+      <div class="video-rahmen">
+        <iframe
+          data-src="https://www.youtube-nocookie.com/embed/{{ medien.einfuehrung_video.id }}?rel=0"
+          title="{{ medien.einfuehrung_video.titel }}"
+          loading="lazy"
+          allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
       </div>
+      <p class="quelle"><a href="https://www.youtube.com/watch?v={{ medien.einfuehrung_video.id }}" target="_blank" rel="noopener noreferrer">Video auf YouTube öffnen</a></p>
+
+      <button id="btn-start" class="knopf gross" type="button">Spiel starten</button>
     </section>
 
-    <!-- ============ STATION 1: BILD ============ -->
-    <section id="station1" class="station" aria-labelledby="s1-titel">
-      <header class="station-header">
-        <h2 id="s1-titel">Station 1 · Das Bild</h2>
-      </header>
+    <!-- ===================== STATION 1: BILD ===================== -->
+    <section id="s1" class="station" aria-labelledby="s1-titel">
+      <p class="etikett">Station 1 · Das Bild</p>
+      <h2 id="s1-titel">Vincent van Gogh, »Die Sternennacht«</h2>
+      <p class="leise">Schau dir das Bild in Ruhe an. Tippe auf »Vergrößern«, um Einzelheiten zu sehen.</p>
 
-      <figure class="bild-rahmen" role="img" aria-label="Vincent van Gogh: Die Sternennacht, 1889, Öl auf Leinwand, Museum of Modern Art New York">
-        <img id="vangogh-bild"
-             src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
-             alt="Vincent van Gogh: Die Sternennacht (1889). Nachthimmel mit wirbelnden Sternen, Mondsichel, Zypresse im Vordergrund, schlafendes Dorf."
-             loading="eager"
-             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-        <div class="bild-fallback" style="display:none;" aria-hidden="true">
-          Das Bild konnte nicht geladen werden.<br>
-          Prüfe deine Internetverbindung oder lege <em>sternennacht.jpg</em> in <em>static/img/</em> ab.
-        </div>
+      <figure class="rahmen">
+        <img id="bild"
+             src="{{ medien.bild.url }}"
+             data-reserve="{{ medien.bild.reserve_url }}"
+             alt="Gemälde: ein Nachthimmel mit großen gelben Sternen und Mondsichel, durchzogen von Wirbeln. Links im Vordergrund eine dunkle, flammenförmige Zypresse, unten ein stilles Dorf mit spitzem Kirchturm vor blauen Bergen.">
+        <p id="bild-fehler" class="bild-fehler versteckt">
+          Das Bild konnte nicht geladen werden. Prüfe die Internetverbindung
+          oder öffne es <a href="{{ medien.bild.seite }}" target="_blank" rel="noopener noreferrer">bei Wikimedia Commons</a>.
+        </p>
+        <figcaption>
+          Vincent van Gogh: <em>Die Sternennacht</em>, Juni 1889, Öl auf Leinwand, Museum of Modern Art, New York.
+          <a href="{{ medien.bild.seite }}" target="_blank" rel="noopener noreferrer">Bild: Wikimedia Commons, gemeinfrei</a>
+        </figcaption>
       </figure>
-      <p class="bild-credit">Vincent van Gogh, »Die Sternennacht« (1889), Museum of Modern Art, New York — Wikimedia Commons (Public Domain)</p>
+      <button id="btn-lupe" class="knopf zweit" type="button">Vergrößern</button>
 
-      <div id="fragen1" class="fragen-container" role="group" aria-label="Fragen zum Bild"></div>
+      <div id="aufgaben-s1" class="aufgaben"></div>
+      <div id="weiter-s1" class="weiter versteckt"></div>
     </section>
 
-    <!-- ============ STATION 2: GEDICHT ============ -->
-    <section id="station2" class="station" aria-labelledby="s2-titel">
-      <header class="station-header">
-        <h2 id="s2-titel">Station 2 · Das Gedicht</h2>
-      </header>
+    <!-- ===================== STATION 2: GEDICHT ===================== -->
+    <section id="s2" class="station" aria-labelledby="s2-titel">
+      <p class="etikett">Station 2 · Das Gedicht</p>
+      <h2 id="s2-titel">Max Dauthendey, »Die Sommernacht«</h2>
 
-      <blockquote class="gedicht" cite="https://www.projekt-gutenberg.org/dauthend/">
-        <p>»Die Sommernacht, und andachtvoll der dunkle Garten<br>
-        furchteinflößend in der Stille,<br>
-        das Rauschen der Blätter im Wind…«</p>
-        <footer>— Max Dauthendey, »Die Sommernacht« (aus: <cite>Der Himmel brennt</cite>, 1902)</footer>
+      <blockquote class="gedicht">
+        <p>
+          Die Sommernacht, und andachtvoll der dunkle Garten<br>
+          Und schwer zufrieden mit den reichen Bäumen.<br>
+          Derselbe Mond, der all die großen Bäume klein gesehen,<br>
+          Vor dem die dunkeln Blätter staunend glänzen,<br>
+          Unwissend stumm gekommen, unwissend stumm vergehen.
+        </p>
+        <p>
+          Der dunkle Garten, draus ein kalter Atem weht,<br>
+          Sehr kühl vom kaltgewordnen Schweiß der Erde.<br>
+          Und immer kommt und geht darin der Mond<br>
+          Und wird nicht müde, nie, und kommt und geht.<br>
+          Doch auszudenken, daß wir müde einst<br>
+          Für immer gehn, unwissend mit uns selbst.
+        </p>
+        <footer>Max Dauthendey (1867–1918), aus: <cite>Reliquien</cite>, 1897. Textfassung nach Hans Bethge, <cite>Deutsche Lyrik seit Liliencron</cite> (Projekt Gutenberg).</footer>
       </blockquote>
 
-      <p class="aufgabe">Ordne jeder Textzeile das passende Bildelement zu.<br>Tippe zuerst die <strong>Zeile</strong>, dann das <strong>Element</strong>.</p>
-
-      <div id="zuordnung2" class="zuordnung-wrapper" role="group" aria-label="Zuordnungsaufgabe Gedicht und Bild"></div>
+      <div id="aufgaben-s2" class="aufgaben"></div>
+      <div id="weiter-s2" class="weiter versteckt"></div>
     </section>
 
-    <!-- ============ STATION 3: MUSIK ============ -->
-    <section id="station3" class="station" aria-labelledby="s3-titel">
-      <header class="station-header">
-        <h2 id="s3-titel">Station 3 · Die Musik</h2>
-      </header>
+    <!-- ===================== STATION 3: LIED ===================== -->
+    <section id="s3" class="station" aria-labelledby="s3-titel">
+      <p class="etikett">Station 3 · Das Lied</p>
+      <h2 id="s3-titel">Claude Debussy, »Clair de lune«</h2>
+      <p>
+        Dritter Satz der <em>Suite bergamasque</em>, begonnen um 1890, überarbeitet
+        und 1905 veröffentlicht. Der Titel (»Mondschein«) stammt von einem Gedicht
+        Paul Verlaines. Du musst nicht das ganze Stück hören. Bleib aber lange
+        genug dran, um Anfang, Mitte und Schluss zu vergleichen.
+      </p>
 
-      <div class="karte musik-karte">
-        <h3>Claude Debussy — »Clair de Lune«</h3>
-        <p>Dritter Satz der <em>Suite bergamasque</em> (1905). Der Titel geht auf Paul Verlaines Gedicht zurück: Mondlicht, das auf stiller Wasser zittert.</p>
+      <div class="video-rahmen">
+        <iframe
+          id="lied-frame"
+          data-src="https://www.youtube-nocookie.com/embed/{{ medien.lied_video.id }}?rel=0"
+          title="{{ medien.lied_video.titel }}"
+          loading="lazy"
+          allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
+      </div>
+      <p class="quelle"><a href="https://www.youtube.com/watch?v={{ medien.lied_video.id }}" target="_blank" rel="noopener noreferrer">Falls das Video nicht startet: auf YouTube öffnen</a></p>
 
-        <div class="audio-wrapper">
-          <label for="audio-player" class="audio-label">Anhören (YouTube, neues Fenster):</label>
-          <a id="youtube-link" href="https://www.youtube.com/watch?v=CvFH_6DNRCY" target="_blank" rel="noopener noreferrer" class="btn audio-btn">
-            ▶  »Clair de Lune« auf YouTube öffnen
-          </a>
-          <p class="audio-hinweis">Der Link öffnet sich in einem neuen Tab. Höre ca. 2–3 Minuten, dann kehre zurück.</p>
-        </div>
+      <div id="aufgaben-s3" class="aufgaben"></div>
+      <div id="weiter-s3" class="weiter versteckt"></div>
+    </section>
+
+    <!-- ===================== STATION 4: VERGLEICH ===================== -->
+    <section id="s4" class="station" aria-labelledby="s4-titel">
+      <p class="etikett">Station 4 · Bild, Wort, Klang</p>
+      <h2 id="s4-titel">Was haben die drei gemeinsam?</h2>
+      <p>
+        Van Goghs Nachthimmel, Dauthendeys Garten, Debussys Mondschein: Sie
+        sind nicht dasselbe, aber sie stehen erkennbar nebeneinander.
+        Jetzt musst du sagen, warum.
+      </p>
+
+      <div id="aufgaben-s4" class="aufgaben"></div>
+      <div id="weiter-s4" class="weiter versteckt"></div>
+    </section>
+
+    <!-- ===================== STATION 5: FINALE ===================== -->
+    <section id="s5" class="station" aria-labelledby="s5-titel">
+      <p class="etikett">Station 5 · Finale</p>
+      <h2 id="s5-titel">Die Tür ist offen</h2>
+
+      <div class="ergebnis">
+        <p class="zeit-gross" id="zeit-gross">00:00</p>
+        <p id="zeit-text"></p>
+        <p>Das Schlüsselwort lautet <strong class="wort">RUHE</strong>. Genau die haben alle drei Werke gesucht.</p>
       </div>
 
-      <div id="fragen3" class="fragen-container" role="group" aria-label="Fragen zur Musik"></div>
-    </section>
+      <h3>Was du mitnimmst</h3>
 
-    <!-- ============ STATION 4: VERGLEICH ============ -->
-    <section id="station4" class="station" aria-labelledby="s4-titel">
-      <header class="station-header">
-        <h2 id="s4-titel">Station 4 · Musik, Wort, Farbe</h2>
-      </header>
-
-      <p class="aufgabe">Was halten Debussys Musik, Dauthendeys Gedicht und Van Goghs Bild gemeinsam? Wähle <strong>alle</strong> passenden Aussagen.</p>
-
-      <div id="vergleich4" class="vergleich-container" role="group" aria-label="Vergleichsaufgabe"></div>
-    </section>
-
-    <!-- ============ STATION 5: FINALE ============ -->
-    <section id="station5" class="station" aria-labelledby="s5-titel">
-      <header class="station-header">
-        <h2 id="s5-titel">Finale · Die Nacht läutet</h2>
-      </header>
-
-      <div class="karte finale-karte">
-        <p id="zeit-ergebnis" class="zeit-ergebnis"></p>
-
-        <h3>Der Impressionismus in drei Zügen</h3>
-        <ul class="zusammenfassung">
-          <li><strong>Zeitgeist:</strong> Industrialisierung und Urbanisierung beschleunigten das Leben — Künstler suchten Ruhe und Natur als Rückzugsort.</li>
-          <li><strong>Klang:</strong> Debussys »Clair de Lune« löst starre Formen auf: weiche, flüchtige Momentaufnahmen statt strenger Struktur.</li>
-          <li><strong>Bild:</strong> Van Goghs wirbelnde Pinselstriche fangen Bewegung und Stimmung ein — das Gefühl zählt mehr als die genaue Abbildung.</li>
-        </ul>
-
-        <button class="btn gross" id="btn-neustart" type="button">Noch einmal spielen</button>
+      <div class="zusammenfassung">
+        <p><strong>Die Zeit.</strong> Im 19. Jahrhundert verändern Industrialisierung und Eisenbahn das Leben. Städte wie Paris wachsen rasant, Fabriken und Verkehr machen sie laut und eng. Viele Künstler wenden sich dem Licht, der Landschaft und dem Augenblick zu: Natur wird zum Rückzugsort.</p>
+        <p><strong>Das Bild.</strong> Der Name »Impressionismus« geht auf Claude Monets <em>Impression, soleil levant</em> (1872) zurück und war zuerst spöttisch gemeint. Gemalt wird, wie ein Moment <em>wirkt</em>, nicht wie er im Detail aussieht: Licht, Farbe, sichtbarer Pinselstrich.</p>
+        <p><strong>Die Musik.</strong> Debussy setzt Klangfarben und schwebende Harmonien an die Stelle von Spannungsbögen und Auflösungen. Das Stück erzählt nichts, es hält eine Stimmung fest. (Er selbst mochte das Wort »Impressionismus« für seine Musik übrigens nicht.)</p>
+        <p><strong>Eine Einordnung.</strong> Van Gogh gilt meist als Postimpressionist. Er nutzt Farbe und Pinselstrich nicht, um flüchtiges Licht zu beobachten, sondern um auszudrücken, wie er die Nacht erlebt. Die Verwandtschaft zu Dauthendey und Debussy liegt im Rückzug in eine innere, stille Welt, nicht in einer gemeinsamen Technik.</p>
       </div>
+
+      <button id="btn-neu" class="knopf gross" type="button">Noch einmal spielen</button>
     </section>
 
   </main>
 
-  <!-- Ende-Overlay -->
-  <div id="endeschleier" class="versteckt" role="dialog" aria-modal="true" aria-labelledby="ende-titel">
+  <!-- Bild-Lupe -->
+  <div id="lupe" class="versteckt" role="dialog" aria-modal="true" aria-label="Bild vergrößert">
+    <button id="btn-lupe-zu" class="knopf zweit" type="button">Schließen</button>
+    <div class="lupe-flaeche"><img id="lupe-bild" alt="Die Sternennacht von Vincent van Gogh, vergrößert"></div>
+  </div>
+
+  <!-- Zeit abgelaufen -->
+  <div id="ende" class="versteckt" role="alertdialog" aria-modal="true" aria-labelledby="ende-titel">
     <div class="ende-box">
       <h2 id="ende-titel">Die Zeit ist um.</h2>
       <p id="ende-text"></p>
-      <button class="btn gross" id="btn-endeneustart" type="button">Von vorn beginnen</button>
+      <button id="btn-ende-neu" class="knopf gross" type="button">Von vorn beginnen</button>
     </div>
   </div>
 
-  <script src="/static/script.js?v=20261207"></script>
+  <script src="/script.js"></script>
 </body>
 </html>
