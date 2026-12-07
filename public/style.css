@@ -1,6 +1,6 @@
 /* Nacht im Impressionismus – Gestaltung
    Ruhig und hell, in der Art moderner Produktseiten: Systemschrift, große enge Überschriften,
-   weiße Kacheln auf hellgrauem Grund, eine einzige Akzentfarbe (Orange), runde Pillen-Buttons.
+   weiße Kacheln auf hellgrauem Grund, eine einzige Akzentfarbe (dunkles Grün), runde Pillen-Buttons.
    Keine Verläufe, keine Schatten auf Kacheln, keine Einblend-Animationen. Große Tippflächen. */
 
 :root {
@@ -9,9 +9,9 @@
   --text: #1d1d1f;
   --text-leise: #6e6e73;
   --linie: rgba(0, 0, 0, .1);
-  --orange: #d45500;
-  --orange-link: #b94700;
-  --orange-hell: #fdeee0;
+  --akzent: #1b5e3a;
+  --akzent-link: #14532d;
+  --akzent-hell: #ebebf0;
   --gruen: #248a3d;
   --gruen-hell: #e6f4ea;
   --rot: #d70015;
@@ -52,8 +52,8 @@ p { margin: 0 0 1em; }
 .lead { font-size: clamp(1.15rem, 3vw, 1.35rem); line-height: 1.4; color: var(--text-leise); margin: .9rem auto 0; max-width: 34em; }
 .leise { color: var(--text-leise); }
 .eyebrow { font-size: .95rem; font-weight: 600; color: var(--text-leise); margin: 0 0 .5rem; }
-a { color: var(--orange-link); text-underline-offset: 3px; }
-a:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+a { color: var(--akzent-link); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--akzent); outline-offset: 3px; }
 
 /* ---------- Kopfzeile ---------- */
 #kopf {
@@ -75,7 +75,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outlin
   border-radius: 8px; background: rgba(0, 0, 0, .06);
   font-size: 1.1rem; font-weight: 600; color: #fff;
 }
-.slot.voll { background: var(--orange); }
+.slot.voll { background: var(--akzent); }
 .slot.voll::after { content: attr(data-buchstabe); }
 
 /* ---------- Seitenaufbau ---------- */
@@ -118,15 +118,15 @@ main { max-width: 760px; margin: 0 auto; padding: 0 1.1rem 4.5rem; }
   padding: .75rem 1.7rem;
   border: 0;
   border-radius: 980px;
-  background: var(--orange);
+  background: var(--akzent);
   color: #fff;
   cursor: pointer;
   touch-action: manipulation;
 }
-.knopf:active { background: #b84a00; }
+.knopf:active { background: #14472c; }
 .knopf.gross { display: block; margin: 2rem auto 0; min-width: 15rem; font-size: 1.15rem; }
-.knopf.zweit { background: transparent; color: var(--orange-link); box-shadow: inset 0 0 0 1px var(--orange-link); }
-.knopf.zweit:active { background: var(--orange-hell); }
+.knopf.zweit { background: transparent; color: var(--akzent-link); box-shadow: inset 0 0 0 1px var(--akzent-link); }
+.knopf.zweit:active { background: var(--akzent-hell); }
 .knopf:disabled { opacity: .4; cursor: default; }
 
 /* ---------- Aufgaben ---------- */
@@ -150,7 +150,7 @@ main { max-width: 760px; margin: 0 auto; padding: 0 1.1rem 4.5rem; }
   cursor: pointer;
   touch-action: manipulation;
 }
-.antwort[aria-pressed="true"] { background: var(--orange-hell); box-shadow: inset 0 0 0 2px var(--orange); }
+.antwort[aria-pressed="true"] { background: var(--akzent-hell); box-shadow: inset 0 0 0 2px var(--akzent); }
 .antwort.richtig { background: var(--gruen-hell); box-shadow: inset 0 0 0 2px var(--gruen); }
 .antwort.falsch { background: var(--rot-hell); box-shadow: inset 0 0 0 2px var(--rot); animation: zittern .4s; }
 .antwort:disabled { cursor: default; color: var(--text); }

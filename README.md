@@ -19,7 +19,7 @@ Die Werte stehen oben in `public/script.js`.
 ## Gestaltung
 
 Helle Kacheln auf hellgrauem Grund, Systemschrift (auf Apple-Geräten die dort eingebaute Schrift), große und eng gesetzte
-Überschriften, runde Buttons und Orange als einzige Akzentfarbe. Bewusst weggelassen: Verläufe, Schatten auf Kacheln,
+Überschriften, runde Buttons und Dunkelgrün als einzige Akzentfarbe. Bewusst weggelassen: Verläufe, Schatten auf Kacheln,
 Einblend-Animationen, Icons und externe Schriften. Die Farben stehen als Variablen oben in `public/style.css`.
 
 ## Projektstruktur
