@@ -33,16 +33,16 @@
       <div class="kachel">
         <h2>So läuft&rsquo;s</h2>
         <ol class="regeln">
-          <li>Du hast 15 Minuten. Die Uhr startet erst, wenn du unten auf »Spiel starten« tippst.</li>
-          <li>Es gibt vier Stationen mit je vier Aufgaben. Schaffst du eine Station, kriegst du einen Buchstaben fürs Schlüsselwort.</li>
-          <li>Wildes Raten bringt nichts: Jede falsche Antwort kostet 10 Sekunden, eine falsche Mehrfachauswahl sogar 15.</li>
-          <li>Läuft die Zeit ab, geht&rsquo;s von vorn los. Ist kein Drama.</li>
+          <li>Du hast 15 Minuten. Die Uhr startet erst, wenn du auf »Spiel starten« tippst.</li>
+          <li>Vier Stationen mit je vier Aufgaben. Für jede geschaffte Station gibt&rsquo;s einen Buchstaben fürs Schlüsselwort.</li>
+          <li>Nicht wild raten: Jede falsche Antwort kostet 10 Sekunden, eine falsche Mehrfachauswahl 15.</li>
+          <li>Ist die Zeit um, geht&rsquo;s von vorn los. Kein Drama.</li>
         </ol>
       </div>
 
       <div class="kachel">
         <h2>Info</h2>
-        <p class="leise">Noch nie was von Impressionismus gehört? Dieses Video erklärt es in etwa einer Minute.</p>
+        <p class="leise">Noch nie was von Impressionismus gehört? Das Video erklärt&rsquo;s in etwa einer Minute.</p>
         <div class="video-rahmen">
           <iframe
             data-src="https://www.youtube-nocookie.com/embed/{{ medien.einfuehrung_video.id }}?rel=0"
@@ -63,7 +63,7 @@
       <div class="kopfblock">
         <p class="eyebrow">Station 1 · Das Bild</p>
         <h2 id="s1-titel">Die Sternennacht</h2>
-        <p class="lead">Vincent van Gogh, 1889. Nimm dir kurz Zeit und schau genau hin.</p>
+        <p class="lead">Vincent van Gogh, 1889. Schau genau hin.</p>
       </div>
 
       <figure class="bildkachel">
@@ -72,7 +72,7 @@
              data-quellen="{{ medien.bild.quellen | tojson | forceescape }}"
              alt="Gemälde: ein Nachthimmel mit großen gelben Sternen und einer Mondsichel, durchzogen von Wirbeln. Links im Vordergrund eine dunkle, flammenförmige Zypresse, unten ein stilles Dorf mit spitzem Kirchturm vor blauen Bergen.">
         <p id="bild-fehler" class="bild-fehler versteckt">
-          Das Bild will gerade nicht laden. Check mal deine Internetverbindung oder schau es dir
+          Das Bild lädt gerade nicht. Check deine Verbindung oder schau es dir
           <a href="{{ medien.bild.seite }}" target="_blank" rel="noopener noreferrer">direkt bei Wikimedia Commons</a> an.
         </p>
         <figcaption>
@@ -165,21 +165,21 @@
         <p class="eyebrow">Restzeit</p>
         <p class="zeit-gross" id="zeit-gross">00:00</p>
         <p id="zeit-text"></p>
-        <p class="wortzeile">Das Schlüsselwort lautet <strong class="wort">RUHE</strong>. Genau die haben alle drei gesucht.</p>
+        <p class="wortzeile">Das Schlüsselwort ist <strong class="wort">RUHE</strong>. Genau die haben alle drei gesucht.</p>
       </div>
 
       <div class="kachel zusammenfassung">
         <h3>Wie es dazu kam</h3>
-        <p>Im 19. Jahrhundert wurde alles schneller und lauter: Fabriken, Eisenbahnen, riesige Städte wie Paris. Wer konnte, fuhr raus aufs Land, um Licht und Ruhe zu finden. Viele Maler haben ihre Staffelei gleich dort aufgestellt.</p>
+        <p>Im 19. Jahrhundert wurde alles schneller und lauter: Fabriken, Eisenbahnen, riesige Städte wie Paris. Wer konnte, fuhr raus aufs Land, um Ruhe und Licht zu finden. Viele Maler stellten ihre Staffelei gleich dort auf.</p>
 
         <h3>Wie der Name entstand</h3>
-        <p>»Impressionismus« geht auf Claude Monets Bild <em>Impression, soleil levant</em> von 1872 zurück. Ein Kritiker meinte das Wort damals spöttisch, geblieben ist es trotzdem. Die Maler wollten einfach festhalten, wie ein Augenblick wirkt: das Licht, die Farben, und den Pinselstrich durfte man ruhig sehen.</p>
+        <p>Der Name geht auf Monets Bild <em>Impression, soleil levant</em> von 1872 zurück. Ein Kritiker meinte das spöttisch, geblieben ist er trotzdem. Die Maler wollten festhalten, wie ein Augenblick wirkt: Licht, Farben, und den Pinselstrich durfte man ruhig sehen.</p>
 
         <h3>Und die Musik?</h3>
-        <p>Debussy arbeitet mit Klangfarben und Akkorden, die eher schweben, als dass sie sich auflösen. Seine Musik erzählt keine Geschichte, sie fängt eine Stimmung ein. Das Wort »Impressionismus« fand er für seine Musik übrigens selbst nicht so toll.</p>
+        <p>Debussy arbeitet mit Klangfarben und schwebenden Akkorden. Seine Musik erzählt keine Geschichte, sie fängt eine Stimmung ein. Das Wort »Impressionismus« mochte er dafür übrigens selbst nicht.</p>
 
         <h3>Und Van Gogh?</h3>
-        <p>Der gilt eigentlich als Postimpressionist. Er hat nicht vor Ort gemalt, sondern aus dem Gedächtnis, und Farbe und Pinselstrich genutzt, um ein Gefühl rüberzubringen. Mit Dauthendey und Debussy verbindet ihn vor allem die Sehnsucht nach einer stillen Welt, weniger die Technik.</p>
+        <p>Streng genommen ist er Postimpressionist. Er hat nicht vor Ort gemalt, sondern aus dem Gedächtnis, und Farbe und Pinselstrich genutzt, um ein Gefühl zu zeigen. Mit Dauthendey und Debussy verbindet ihn vor allem die Sehnsucht nach einer stillen Welt.</p>
       </div>
 
       <button id="btn-neu" class="knopf gross" type="button">Nochmal spielen</button>

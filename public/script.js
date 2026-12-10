@@ -17,34 +17,34 @@ const STATIONEN = {
   1: [
     {
       typ: "wahl",
-      frage: "Der Himmel ist der unruhigste Teil des Bildes. Wie kriegt Van Gogh die Bewegung da rein?",
+      frage: "Der Himmel ist hier das Unruhigste. Wie kriegt Van Gogh die Bewegung hin?",
       optionen: [
-        "Mit langen, geschwungenen Pinselstrichen. Sie ziehen als Wellen und Spiralen durch den Himmel, man sieht förmlich den Wind.",
-        "Mit winzigen Farbpunkten, die sich erst aus der Ferne zu einem Bild mischen.",
-        "Mit weichen, kaum sichtbaren Übergängen, der Himmel wirkt glatt wie Wasser.",
-        "Mit flachen Farbflächen, bei denen man gar keinen Pinselstrich sieht."
+        "Mit langen, geschwungenen Pinselstrichen, die wie Wellen und Spiralen durch den Himmel ziehen.",
+        "Mit winzigen Farbpunkten, die erst aus der Ferne ein Bild ergeben.",
+        "Mit weichen Übergängen, der Himmel wirkt glatt wie Wasser.",
+        "Mit flachen Farbflächen ohne sichtbaren Pinselstrich."
       ],
       richtig: 0
     },
     {
       typ: "wahl",
-      frage: "Zwei Dinge ragen senkrecht auf: der Kirchturm im Dorf und die dunkle Zypresse links. Wie wirken die beiden?",
+      frage: "Links die dunkle Zypresse, unten der Kirchturm im Dorf. Wie wirken die beiden?",
       optionen: [
-        "Beide sind gleich groß und gleich ruhig, sie halten das Bild im Gleichgewicht.",
-        "Der Turm ragt über alles hinaus und ist das Hauptmotiv. Die Zypresse ist nur Deko am Rand.",
-        "Der Turm ist klein und steht ruhig im Tal. Die Zypresse ist riesig, fast schwarz und lodert wie eine Flamme nach oben. Die wirkt ziemlich bedrohlich.",
-        "Die Zypresse ist hell und leicht, der Turm dunkel und schwer. Wirkt alles ganz freundlich."
+        "Beide sind gleich groß und ruhig, das hält das Bild im Gleichgewicht.",
+        "Der Turm ist das Hauptmotiv, die Zypresse nur Deko am Rand.",
+        "Der Turm steht klein und ruhig im Tal. Die Zypresse ist riesig, fast schwarz und lodert wie eine Flamme nach oben. Ziemlich bedrohlich.",
+        "Die Zypresse wirkt hell und leicht, der Turm dunkel und schwer. Alles ganz freundlich."
       ],
       richtig: 2
     },
     {
       typ: "wahl",
-      frage: "Wie würdest du die Stimmung des Bildes beschreiben?",
+      frage: "Wie wirkt das Bild auf dich?",
       optionen: [
-        "Ein entspannter, heiterer Abend, bei dem alles gleichmäßig leuchtet.",
-        "Eine nüchterne Ansicht eines Dorfes, so genau wie ein Foto.",
-        "Unten liegt ein stilles Dorf, oben und links ist ordentlich was los. Geborgenheit und Angst in einem Bild.",
-        "Eine leere, tote Nacht ohne Licht und ohne Leben."
+        "Ein entspannter, heiterer Abend, alles leuchtet gleichmäßig.",
+        "Eine nüchterne Ansicht eines Dorfes, genau wie ein Foto.",
+        "Unten ein stilles Dorf, oben ordentlich was los. Geborgenheit und Angst in einem Bild.",
+        "Eine leere, tote Nacht ohne Licht."
       ],
       richtig: 2
     },
@@ -52,8 +52,8 @@ const STATIONEN = {
       typ: "wahl",
       frage: "Wie ist das Bild entstanden?",
       optionen: [
-        "Direkt vor Ort in der Nacht, mit der Staffelei unter freiem Himmel.",
-        "Aus dem Gedächtnis, in seinem Zimmer in einer Heilanstalt in Südfrankreich. Was er aus dem Fenster sah, mischte sich mit Erfundenem.",
+        "Direkt vor Ort in der Nacht, die Staffelei unter freiem Himmel.",
+        "Aus dem Gedächtnis, in seinem Zimmer in der Heilanstalt in Südfrankreich. Fensterblick und Fantasie gemischt.",
         "Nach einem Foto vom Dorf.",
         "Als Auftrag für eine Dorfkirche."
       ],
@@ -64,7 +64,7 @@ const STATIONEN = {
   2: [
     {
       typ: "paare",
-      frage: "Ordne jeder Gedichtzeile das Bildelement zu, das am besten passt.",
+      frage: "Welche Zeile passt zu welchem Teil des Bildes?",
       titelLinks: "Gedichtzeile",
       titelRechts: "Bildelement",
       zitat: true,
@@ -77,18 +77,18 @@ const STATIONEN = {
     },
     {
       typ: "wahl",
-      frage: "Wie verändert sich die Stimmung von der ersten zur zweiten Strophe?",
+      frage: "Wie verändert sich die Stimmung im Gedicht?",
       optionen: [
-        "Das Gedicht bleibt von vorn bis hinten ein heiteres Naturbild.",
-        "Es startet düster und endet mit einem hoffnungsvollen Sonnenaufgang.",
-        "Aus der Naturbeschreibung wird plötzlich eine politische Anklage gegen die Stadt.",
-        "Erst ein ruhiges, andächtiges Nachtbild. Am Ende kippt es in einen beklemmenden Gedanken an die eigene Vergänglichkeit."
+        "Von vorn bis hinten ein heiteres Naturbild.",
+        "Erst düster, am Ende ein hoffnungsvoller Sonnenaufgang.",
+        "Aus Naturbeschreibung wird plötzlich Kritik an der Stadt.",
+        "Erst ein ruhiges, andächtiges Nachtbild, am Ende der beklemmende Gedanke an die eigene Vergänglichkeit."
       ],
       richtig: 3
     },
     {
       typ: "wahl",
-      frage: "In der zweiten Strophe »wird nicht müde« der Mond. Wem stellt der Dichter ihn gegenüber?",
+      frage: "Der Mond »wird nicht müde«. Wem stellt der Dichter ihn gegenüber?",
       optionen: [
         "Den Sternen, die nach und nach ausgehen.",
         "Dem Garten, der im Herbst verdorrt.",
@@ -99,7 +99,7 @@ const STATIONEN = {
     },
     {
       typ: "wahl",
-      frage: "Welche Zeile beschreibt eher etwas, das man spürt, und weniger etwas, das man sieht?",
+      frage: "Welche Zeile beschreibt eher etwas, das man spürt, als etwas, das man sieht?",
       optionen: [
         "Derselbe Mond, der all die großen Bäume klein gesehen,",
         "Und immer kommt und geht darin der Mond",
@@ -113,23 +113,23 @@ const STATIONEN = {
   3: [
     {
       typ: "wahl",
-      frage: "Hör in die ersten ein, zwei Minuten rein. Was fällt dir am Anfang auf?",
+      frage: "Hör mal in die ersten ein, zwei Minuten rein. Was fällt dir auf?",
       optionen: [
         "Ein treibender Dreiertakt, fast wie ein Walzer.",
-        "Ein kurzes, hart angeschlagenes Motiv, das sich ständig wiederholt.",
-        "Eine weiche, leise Melodie, die in Bögen steigt und fällt. Darunter laufen gebrochene Akkorde. Klingt weder nach Marsch noch nach Tanz.",
-        "Nur eine einzelne Melodielinie, ganz ohne Begleitung."
+        "Ein kurzes, hartes Motiv, das ständig wiederkommt.",
+        "Eine weiche, leise Melodie in Bögen, darunter sanft fließende Akkorde. Weder Marsch noch Tanz.",
+        "Eine einzelne Melodielinie ganz ohne Begleitung."
       ],
       richtig: 2
     },
     {
       typ: "wahl",
-      frage: "In der Mitte wird die Musik bewegter, die Begleitung rollt in Wellen über die Tasten. Wie geht's weiter?",
+      frage: "In der Mitte wird es bewegter, die Begleitung rollt in Wellen über die Tasten. Und dann?",
       optionen: [
-        "Sie steigert sich bis zu einem emotionalen Höhepunkt und kommt dann wieder in die leise Stimmung vom Anfang zurück.",
-        "Sie bricht plötzlich ab und endet mit einem lauten Schlussakkord.",
-        "Sie bleibt von der ersten bis zur letzten Note gleich laut und gleich schnell.",
-        "Sie wechselt in ein schnelles, tanzbares Finale."
+        "Es steigert sich bis zu einem Höhepunkt und wird dann wieder leise wie am Anfang.",
+        "Es bricht plötzlich ab und endet mit einem lauten Schlussakkord.",
+        "Alles bleibt von Anfang bis Ende gleich laut und gleich schnell.",
+        "Es wechselt in ein schnelles, tanzbares Finale."
       ],
       richtig: 0
     },
@@ -138,21 +138,21 @@ const STATIONEN = {
       frage: "Woher hat das Stück seinen Namen?",
       optionen: [
         "Von einem Gemälde von Claude Monet.",
-        "Von einem Gedicht des französischen Dichters Paul Verlaine, das »Clair de lune« heißt.",
-        "Von einem nächtlichen Spaziergang bei Vollmond, den Debussy in einem Brief beschrieben hat.",
+        "Von einem Gedicht von Paul Verlaine, das »Clair de lune« heißt.",
+        "Von einem Vollmond-Spaziergang, den Debussy in einem Brief beschrieben hat.",
         "Von einem französischen Volkslied."
       ],
       richtig: 1
     },
     {
       typ: "mehrfach",
-      frage: "Warum zählt man das Stück zur impressionistischen Musik?",
+      frage: "Warum gilt das Stück als impressionistisch?",
       optionen: [
         { t: "Klangfarbe und Stimmung sind wichtiger als eine klare Handlung.", r: true },
-        { t: "Die Harmonien schweben. Akkorde stehen eher wie Farben nebeneinander, statt streng aufgelöst zu werden.", r: true },
-        { t: "Das Stück malt die Stimmung von Mondschein. Eine Geschichte erzählt es nicht.", r: true },
-        { t: "Es ist streng nach der Sonatenform gebaut, wie ein klassischer erster Satz.", r: false },
-        { t: "Ein Held kämpft sich durch einen Sturm und gewinnt am Ende.", r: false }
+        { t: "Die Harmonien schweben, Akkorde stehen wie Farben nebeneinander.", r: true },
+        { t: "Es malt eine Mondschein-Stimmung, statt eine Geschichte zu erzählen.", r: true },
+        { t: "Es ist streng nach der Sonatenform gebaut.", r: false },
+        { t: "Ein Held kämpft sich durch einen Sturm und gewinnt.", r: false }
       ]
     }
   ],
@@ -160,21 +160,21 @@ const STATIONEN = {
   4: [
     {
       typ: "mehrfach",
-      frage: "Welche Aussagen stimmen für Bild, Gedicht und Klavierstück gleichermaßen?",
+      frage: "Was trifft auf Bild, Gedicht und Klavierstück zu?",
       optionen: [
-        { t: "Alle drei halten einen Augenblick und eine Stimmung fest. Eine Handlung erzählen sie nicht.", r: true },
-        { t: "Alle drei führen weg von Lärm und Hektik der Stadt, hin zu Nacht, Natur und Stille.", r: true },
-        { t: "Keins davon will politisch etwas durchsetzen. Sie wirken über Eindruck und Gefühl.", r: true },
-        { t: "Das persönliche Empfinden ist wichtiger als eine genaue Abbildung der Wirklichkeit.", r: true },
-        { t: "Sie zeigen Fabriken, Bahnhöfe und Arbeiter der Industrialisierung.", r: false },
+        { t: "Alle drei halten einen Augenblick und eine Stimmung fest, statt eine Geschichte zu erzählen.", r: true },
+        { t: "Alle drei führen weg von Stadt und Lärm, hin zu Nacht, Natur und Stille.", r: true },
+        { t: "Keins will politisch etwas durchsetzen. Sie wirken über Eindruck und Gefühl.", r: true },
+        { t: "Das eigene Empfinden zählt mehr als eine genaue Abbildung der Wirklichkeit.", r: true },
+        { t: "Sie zeigen Fabriken, Bahnhöfe und Arbeiter.", r: false },
         { t: "Sie feiern einen hellen, fröhlichen Sommertag.", r: false },
-        { t: "Sie halten sich streng an die Formregeln der Akademie.", r: false },
+        { t: "Sie halten sich streng an die Regeln der Akademie.", r: false },
         { t: "Sie halten ein bestimmtes historisches Ereignis fest.", r: false }
       ]
     },
     {
       typ: "paare",
-      frage: "Jedes Werk hält den Augenblick auf seine eigene Art fest. Ordne zu.",
+      frage: "Jedes Werk fängt den Augenblick anders ein. Ordne zu.",
       titelLinks: "Werk",
       titelRechts: "Mittel",
       zitat: false,
@@ -183,14 +183,14 @@ const STATIONEN = {
         { id: "b", links: "Dauthendeys Gedicht", rechts: "Sinneseindrücke und Wiederholung (»kommt und geht«)" },
         { id: "c", links: "Debussys Lied", rechts: "Weiche Klangfarben und schwebende Harmonien" }
       ],
-      ablenker: ["Ein streng gegliederter Aufbau nach festen Formregeln"]
+      ablenker: ["Strenger Aufbau nach festen Formregeln"]
     },
     {
       typ: "wahl",
-      frage: "Warum wurde Ruhe um 1890 zur Sehnsucht?",
+      frage: "Warum sehnten sich die Leute um 1890 nach Ruhe?",
       optionen: [
-        "Industrialisierung und Urbanisierung: Fabriken, Eisenbahnen und schnell wachsende Städte machten das Leben lauter, hektischer und enger.",
-        "Es gab keine technischen Neuerungen mehr und den Künstlern war langweilig.",
+        "Industrialisierung und Urbanisierung: Fabriken, Eisenbahnen und wachsende Städte machten alles lauter, hektischer und enger.",
+        "Es gab keine technischen Neuerungen mehr, den Künstlern war langweilig.",
         "Landschaften zu malen war verboten, also wichen die Künstler in die Nacht aus.",
         "Die Künstler wollten Fabrikarbeiter politisch aufwiegeln."
       ],
@@ -198,12 +198,12 @@ const STATIONEN = {
     },
     {
       typ: "wahl",
-      frage: "Bild und Lied suchen beide Ruhe. Wo liegt der größte Unterschied?",
+      frage: "Bild und Lied suchen beide Ruhe. Was unterscheidet sie am meisten?",
       optionen: [
         "Van Gogh will politisch überzeugen, Debussy nicht.",
-        "Van Goghs Himmel ist aufgewühlt und unruhig. Debussys Stück bleibt im Ganzen sanft und zieht einen eher in die Stille hinein.",
+        "Van Goghs Himmel ist aufgewühlt, Debussys Stück bleibt sanft und zieht einen in die Stille.",
         "Die Musik erzählt eine Geschichte, das Bild zeigt nur Farben.",
-        "Das Bild ist draußen vor der Natur entstanden, die Musik am Klavier nach einem Gemälde."
+        "Das Bild entstand draußen in der Natur, die Musik am Klavier nach einem Gemälde."
       ],
       richtig: 1
     }
@@ -419,7 +419,7 @@ function bauMehrfach(wrap, def, nr, idx) {
   pruefen.type = "button";
   pruefen.addEventListener("click", () => {
     if (fertig || beendet) return;
-    if (!buttons.some(gewaehlt)) { sage(m, "Wähl erstmal mindestens eine Aussage aus.", "schlecht"); return; }
+    if (!buttons.some(gewaehlt)) { sage(m, "Wähl erstmal etwas aus.", "schlecht"); return; }
     const fehlend = buttons.filter(b => b._richtig && !gewaehlt(b)).length;
     const falsch = buttons.filter(b => !b._richtig && gewaehlt(b));
     if (fehlend === 0 && falsch.length === 0) {
